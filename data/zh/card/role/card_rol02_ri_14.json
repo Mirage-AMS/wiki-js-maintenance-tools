@@ -43,8 +43,8 @@
         "card_info_element_tooltip": null,
         "card_package_info": "角色扩展包02",
         "card_match_info": "∞",
-        "card_image_url": "/assets/image/deck_role_intro02_14.jpg",
-        "card_thumbnail_url": "/assets/thumbnail/role_intro_faceless.jpg",
+        "card_image_url": "/assets/image/deck_role_intro02_14.webp",
+        "card_thumbnail_url": "/assets/thumbnail/role_intro_faceless.webp",
         "card_basic_info": "角色 / 专属",
         "card_element_marks": [],
         "card_element_mark_num": 0,
@@ -73,13 +73,13 @@
             "path": "/card/role/card_rol02_ro_27",
             "card_name": "千人千面",
             "brief_description": "规则 / 专属",
-            "card_thumbnail_url": "/assets/thumbnail/faceless_human_variety.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/faceless_human_variety.webp"
         },
         {
             "path": "/card/role/card_rol02_ro_28",
             "card_name": "剥皮刀",
             "brief_description": "低级 / 情报 / 专属 · 造物",
-            "card_thumbnail_url": "/assets/thumbnail/faceless_peeling_knife.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/faceless_peeling_knife.webp"
         }
     ]
 }

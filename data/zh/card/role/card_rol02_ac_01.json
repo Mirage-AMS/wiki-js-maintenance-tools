@@ -39,8 +39,8 @@
         "card_info_solo_mulligan": null,
         "card_package_info": "角色扩展包02",
         "card_match_info": "∞",
-        "card_image_url": "/assets/image/deck_accessory_dba_01.jpg",
-        "card_thumbnail_url": "/assets/thumbnail/arya_eaglet.jpg",
+        "card_image_url": "/assets/image/deck_accessory_dba_01.webp",
+        "card_thumbnail_url": "/assets/thumbnail/arya_eaglet.webp",
         "card_basic_info": "低级 / 生物",
         "card_element_marks": [
             "${eE01}"
@@ -69,13 +69,13 @@
             "path": "/card/role/card_rol02_ro_15",
             "card_name": "鹰舍邂逅",
             "brief_description": "规则 / 专属",
-            "card_thumbnail_url": "/assets/thumbnail/arya_gift.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/arya_gift.webp"
         },
         {
             "path": "/card/role/card_rol02_ac_02",
             "card_name": "矛隼",
             "brief_description": "中级 / 生物",
-            "card_thumbnail_url": "/assets/thumbnail/arya_gyrfalcon.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/arya_gyrfalcon.webp"
         }
     ]
 }

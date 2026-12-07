@@ -38,8 +38,8 @@
         "card_info_element_tooltip": null,
         "card_package_info": "角色扩展包01",
         "card_match_info": "∞",
-        "card_image_url": "/assets/image/deck_role_intro01_03.jpg",
-        "card_thumbnail_url": "/assets/thumbnail/role_intro_el.jpg",
+        "card_image_url": "/assets/image/deck_role_intro01_03.webp",
+        "card_thumbnail_url": "/assets/thumbnail/role_intro_el.webp",
         "card_basic_info": "角色 / 专属",
         "card_element_marks": [],
         "card_element_mark_num": 0,
@@ -68,13 +68,13 @@
             "path": "/card/role/card_rol01_ro_05",
             "card_name": "金刚铸魂",
             "brief_description": "低级 / 情报 / 专属 · 造物",
-            "card_thumbnail_url": "/assets/thumbnail/master_forging.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/master_forging.webp"
         },
         {
             "path": "/card/role/card_rol01_ro_06",
             "card_name": "激昂澎湃",
             "brief_description": "中级 / 情报 / 专属 · 法术",
-            "card_thumbnail_url": "/assets/thumbnail/master_fire.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/master_fire.webp"
         }
     ]
 }

@@ -38,8 +38,8 @@
         "card_info_element_tooltip": null,
         "card_package_info": "角色扩展包02",
         "card_match_info": "∞",
-        "card_image_url": "/assets/image/deck_role_intro02_03.jpg",
-        "card_thumbnail_url": "/assets/thumbnail/role_intro_archon.jpg",
+        "card_image_url": "/assets/image/deck_role_intro02_03.webp",
+        "card_thumbnail_url": "/assets/thumbnail/role_intro_archon.webp",
         "card_basic_info": "角色 / 专属",
         "card_element_marks": [],
         "card_element_mark_num": 0,
@@ -68,13 +68,13 @@
             "path": "/card/role/card_rol02_ro_07",
             "card_name": "执政手腕",
             "brief_description": "低级 / 事件 / 专属",
-            "card_thumbnail_url": "/assets/thumbnail/archon_skill.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/archon_skill.webp"
         },
         {
             "path": "/card/role/card_rol02_ro_08",
             "card_name": "令行禁止",
             "brief_description": "中级 / 情报 / 专属 · 造物",
-            "card_thumbnail_url": "/assets/thumbnail/archon_order.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/archon_order.webp"
         }
     ]
 }

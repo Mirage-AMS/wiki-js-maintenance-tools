@@ -41,8 +41,8 @@
         "card_info_solo_mulligan": null,
         "card_package_info": "角色扩展包01",
         "card_match_info": "∞",
-        "card_image_url": "/assets/image/deck_role_info01_13.jpg",
-        "card_thumbnail_url": "/assets/thumbnail/witcher_sword.jpg",
+        "card_image_url": "/assets/image/deck_role_info01_13.webp",
+        "card_thumbnail_url": "/assets/thumbnail/witcher_sword.webp",
         "card_basic_info": "低级 / 情报 / 专属 · 造物",
         "card_element_marks": [],
         "card_element_mark_num": 0,
@@ -80,7 +80,7 @@
             "path": "/card/role/card_rol01_ri_07",
             "card_name": "希玛，狩魔不息",
             "brief_description": "角色 / 专属",
-            "card_thumbnail_url": "/assets/thumbnail/role_intro_sima.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/role_intro_sima.webp"
         }
     ]
 }

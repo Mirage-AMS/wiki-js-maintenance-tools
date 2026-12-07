@@ -46,8 +46,8 @@
         "card_info_solo_mulligan": null,
         "card_package_info": "角色扩展包01",
         "card_match_info": "∞",
-        "card_image_url": "/assets/image/deck_role_info01_09.jpg",
-        "card_thumbnail_url": "/assets/thumbnail/twins_double.jpg",
+        "card_image_url": "/assets/image/deck_role_info01_09.webp",
+        "card_thumbnail_url": "/assets/thumbnail/twins_double.webp",
         "card_basic_info": "低级 / 情报 / 专属 · 造物",
         "card_element_marks": [],
         "card_element_mark_num": 0,
@@ -78,7 +78,7 @@
             "path": "/card/role/card_rol01_ri_05",
             "card_name": "保罗与波娜，那对兄妹",
             "brief_description": "角色 / 专属",
-            "card_thumbnail_url": "/assets/thumbnail/role_intro_paul_pauna.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/role_intro_paul_pauna.webp"
         }
     ]
 }

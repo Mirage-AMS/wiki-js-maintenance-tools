@@ -17,7 +17,7 @@
                     "生物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/slime.jpg"
+                "image": "/assets/thumbnail/slime.webp"
             },
             {
                 "id": 2,
@@ -29,7 +29,7 @@
                     "生物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/shadow_cat.jpg"
+                "image": "/assets/thumbnail/shadow_cat.webp"
             },
             {
                 "id": 3,
@@ -41,7 +41,7 @@
                     "生物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/blind_snake.jpg"
+                "image": "/assets/thumbnail/blind_snake.webp"
             },
             {
                 "id": 4,
@@ -53,7 +53,7 @@
                     "生物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/element_elf.jpg"
+                "image": "/assets/thumbnail/element_elf.webp"
             },
             {
                 "id": 5,
@@ -65,7 +65,7 @@
                     "生物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/horror_wolf.jpg"
+                "image": "/assets/thumbnail/horror_wolf.webp"
             },
             {
                 "id": 6,
@@ -77,7 +77,7 @@
                     "生物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/huge_lizard.jpg"
+                "image": "/assets/thumbnail/huge_lizard.webp"
             },
             {
                 "id": 7,
@@ -89,7 +89,7 @@
                     "生物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/nightmare.jpg"
+                "image": "/assets/thumbnail/nightmare.webp"
             },
             {
                 "id": 8,
@@ -101,7 +101,7 @@
                     "生物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/chimera.jpg"
+                "image": "/assets/thumbnail/chimera.webp"
             },
             {
                 "id": 9,
@@ -113,7 +113,7 @@
                     "生物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/griffin.jpg"
+                "image": "/assets/thumbnail/griffin.webp"
             },
             {
                 "id": 10,
@@ -125,7 +125,7 @@
                     "生物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/fire_dragon.jpg"
+                "image": "/assets/thumbnail/fire_dragon.webp"
             },
             {
                 "id": 11,
@@ -137,7 +137,7 @@
                     "生物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/immortal_oath.jpg"
+                "image": "/assets/thumbnail/immortal_oath.webp"
             },
             {
                 "id": 12,
@@ -149,7 +149,7 @@
                     "植物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/mandela_grass.jpg"
+                "image": "/assets/thumbnail/mandela_grass.webp"
             },
             {
                 "id": 13,
@@ -161,7 +161,7 @@
                     "植物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/konjac.jpg"
+                "image": "/assets/thumbnail/konjac.webp"
             },
             {
                 "id": 14,
@@ -173,7 +173,7 @@
                     "植物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/cave_mushroom.jpg"
+                "image": "/assets/thumbnail/cave_mushroom.webp"
             },
             {
                 "id": 15,
@@ -185,7 +185,7 @@
                     "植物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/chomper.jpg"
+                "image": "/assets/thumbnail/chomper.webp"
             },
             {
                 "id": 16,
@@ -197,7 +197,7 @@
                     "植物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/water_moon_mirror_flower.jpg"
+                "image": "/assets/thumbnail/water_moon_mirror_flower.webp"
             },
             {
                 "id": 17,
@@ -209,7 +209,7 @@
                     "矿物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/rusted_iron.jpg"
+                "image": "/assets/thumbnail/rusted_iron.webp"
             },
             {
                 "id": 18,
@@ -221,7 +221,7 @@
                     "矿物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/turquoise.jpg"
+                "image": "/assets/thumbnail/turquoise.webp"
             },
             {
                 "id": 19,
@@ -233,7 +233,7 @@
                     "矿物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/lunar_stone.jpg"
+                "image": "/assets/thumbnail/lunar_stone.webp"
             },
             {
                 "id": 20,
@@ -245,7 +245,7 @@
                     "矿物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/corundum.jpg"
+                "image": "/assets/thumbnail/corundum.webp"
             },
             {
                 "id": 21,
@@ -257,7 +257,7 @@
                     "矿物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/liquid_mercury.jpg"
+                "image": "/assets/thumbnail/liquid_mercury.webp"
             },
             {
                 "id": 22,
@@ -269,7 +269,7 @@
                     "植物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/lily.jpg"
+                "image": "/assets/thumbnail/lily.webp"
             },
             {
                 "id": 23,
@@ -281,7 +281,7 @@
                     "植物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/poisoned_mushroom_2.jpg"
+                "image": "/assets/thumbnail/poisoned_mushroom_2.webp"
             },
             {
                 "id": 24,
@@ -293,7 +293,7 @@
                     "植物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/mistletoe.jpg"
+                "image": "/assets/thumbnail/mistletoe.webp"
             },
             {
                 "id": 25,
@@ -305,7 +305,7 @@
                     "植物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/sunflower.jpg"
+                "image": "/assets/thumbnail/sunflower.webp"
             },
             {
                 "id": 26,
@@ -317,7 +317,7 @@
                     "植物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/antiaris_toxicaria.jpg"
+                "image": "/assets/thumbnail/antiaris_toxicaria.webp"
             },
             {
                 "id": 27,
@@ -329,7 +329,7 @@
                     "植物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/shadow_beans.jpg"
+                "image": "/assets/thumbnail/shadow_beans.webp"
             },
             {
                 "id": 28,
@@ -341,7 +341,7 @@
                     "植物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/magnolia.jpg"
+                "image": "/assets/thumbnail/magnolia.webp"
             },
             {
                 "id": 29,
@@ -353,7 +353,7 @@
                     "植物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/corpse_grows grass.jpg"
+                "image": "/assets/thumbnail/corpse_grows grass.webp"
             },
             {
                 "id": 30,
@@ -365,7 +365,7 @@
                     "植物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/elderberry.jpg"
+                "image": "/assets/thumbnail/elderberry.webp"
             },
             {
                 "id": 31,
@@ -377,7 +377,7 @@
                     "植物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/ancient_tree.jpg"
+                "image": "/assets/thumbnail/ancient_tree.webp"
             },
             {
                 "id": 32,
@@ -389,7 +389,7 @@
                     "植物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/diphylleia_grayi.jpg"
+                "image": "/assets/thumbnail/diphylleia_grayi.webp"
             },
             {
                 "id": 33,
@@ -401,7 +401,7 @@
                     "矿物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/sphalerite.jpg"
+                "image": "/assets/thumbnail/sphalerite.webp"
             },
             {
                 "id": 34,
@@ -413,7 +413,7 @@
                     "矿物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/topaz.jpg"
+                "image": "/assets/thumbnail/topaz.webp"
             },
             {
                 "id": 35,
@@ -425,7 +425,7 @@
                     "矿物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/gypsum.jpg"
+                "image": "/assets/thumbnail/gypsum.webp"
             },
             {
                 "id": 36,
@@ -437,7 +437,7 @@
                     "矿物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/iron_meteorite.jpg"
+                "image": "/assets/thumbnail/iron_meteorite.webp"
             },
             {
                 "id": 37,
@@ -449,7 +449,7 @@
                     "矿物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/emerald.jpg"
+                "image": "/assets/thumbnail/emerald.webp"
             },
             {
                 "id": 38,
@@ -461,7 +461,7 @@
                     "生物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/beehive.jpg"
+                "image": "/assets/thumbnail/beehive.webp"
             },
             {
                 "id": 39,
@@ -473,7 +473,7 @@
                     "生物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/fox.jpg"
+                "image": "/assets/thumbnail/fox.webp"
             },
             {
                 "id": 40,
@@ -485,7 +485,7 @@
                     "生物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/yellow_dear.jpg"
+                "image": "/assets/thumbnail/yellow_dear.webp"
             },
             {
                 "id": 41,
@@ -497,7 +497,7 @@
                     "生物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/leopard.jpg"
+                "image": "/assets/thumbnail/leopard.webp"
             },
             {
                 "id": 42,
@@ -509,7 +509,7 @@
                     "生物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/tigger.jpg"
+                "image": "/assets/thumbnail/tigger.webp"
             },
             {
                 "id": 43,
@@ -521,7 +521,7 @@
                     "矿物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/pyrite.jpg"
+                "image": "/assets/thumbnail/pyrite.webp"
             },
             {
                 "id": 44,
@@ -533,7 +533,7 @@
                     "矿物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/crystal.jpg"
+                "image": "/assets/thumbnail/crystal.webp"
             },
             {
                 "id": 45,
@@ -545,7 +545,7 @@
                     "矿物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/sulfur.jpg"
+                "image": "/assets/thumbnail/sulfur.webp"
             },
             {
                 "id": 46,
@@ -557,7 +557,7 @@
                     "矿物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/chalcopyrite.jpg"
+                "image": "/assets/thumbnail/chalcopyrite.webp"
             },
             {
                 "id": 47,
@@ -569,7 +569,7 @@
                     "矿物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/garnet.jpg"
+                "image": "/assets/thumbnail/garnet.webp"
             },
             {
                 "id": 48,
@@ -581,7 +581,7 @@
                     "矿物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/cinnabar.jpg"
+                "image": "/assets/thumbnail/cinnabar.webp"
             },
             {
                 "id": 49,
@@ -593,7 +593,7 @@
                     "矿物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/skarn.jpg"
+                "image": "/assets/thumbnail/skarn.webp"
             },
             {
                 "id": 50,
@@ -605,7 +605,7 @@
                     "矿物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/onyx.jpg"
+                "image": "/assets/thumbnail/onyx.webp"
             },
             {
                 "id": 51,
@@ -617,7 +617,7 @@
                     "矿物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/obsidian.jpg"
+                "image": "/assets/thumbnail/obsidian.webp"
             },
             {
                 "id": 52,
@@ -629,7 +629,7 @@
                     "矿物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/omega.jpg"
+                "image": "/assets/thumbnail/omega.webp"
             },
             {
                 "id": 53,
@@ -641,7 +641,7 @@
                     "矿物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/drop_of_goddess.jpg"
+                "image": "/assets/thumbnail/drop_of_goddess.webp"
             },
             {
                 "id": 54,
@@ -653,7 +653,7 @@
                     "植物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/fluorescent_moss.jpg"
+                "image": "/assets/thumbnail/fluorescent_moss.webp"
             },
             {
                 "id": 55,
@@ -665,7 +665,7 @@
                     "植物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/wild_blueberries.jpg"
+                "image": "/assets/thumbnail/wild_blueberries.webp"
             },
             {
                 "id": 56,
@@ -677,7 +677,7 @@
                     "植物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/rhododendron.jpg"
+                "image": "/assets/thumbnail/rhododendron.webp"
             },
             {
                 "id": 57,
@@ -689,7 +689,7 @@
                     "植物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/thorn_flower.jpg"
+                "image": "/assets/thumbnail/thorn_flower.webp"
             },
             {
                 "id": 58,
@@ -701,7 +701,7 @@
                     "植物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/core_of_the furnace.jpg"
+                "image": "/assets/thumbnail/core_of_the furnace.webp"
             },
             {
                 "id": 59,
@@ -713,7 +713,7 @@
                     "生物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/lava_slug.jpg"
+                "image": "/assets/thumbnail/lava_slug.webp"
             },
             {
                 "id": 60,
@@ -725,7 +725,7 @@
                     "生物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/rock_squirrel.jpg"
+                "image": "/assets/thumbnail/rock_squirrel.webp"
             },
             {
                 "id": 61,
@@ -737,7 +737,7 @@
                     "生物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/goat.jpg"
+                "image": "/assets/thumbnail/goat.webp"
             },
             {
                 "id": 62,
@@ -749,7 +749,7 @@
                     "生物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/jackal.jpg"
+                "image": "/assets/thumbnail/jackal.webp"
             },
             {
                 "id": 63,
@@ -761,7 +761,7 @@
                     "生物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/goshawk.jpg"
+                "image": "/assets/thumbnail/goshawk.webp"
             }
         ]
     }

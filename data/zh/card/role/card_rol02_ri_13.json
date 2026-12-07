@@ -43,8 +43,8 @@
         "card_info_element_tooltip": null,
         "card_package_info": "角色扩展包02",
         "card_match_info": "∞",
-        "card_image_url": "/assets/image/deck_role_intro02_13.jpg",
-        "card_thumbnail_url": "/assets/thumbnail/role_intro_louis.jpg",
+        "card_image_url": "/assets/image/deck_role_intro02_13.webp",
+        "card_thumbnail_url": "/assets/thumbnail/role_intro_louis.webp",
         "card_basic_info": "角色 / 专属",
         "card_element_marks": [],
         "card_element_mark_num": 0,
@@ -73,7 +73,7 @@
             "path": "/card/role/card_rol02_ro_26",
             "card_name": "庸王自扰",
             "brief_description": "规则 / 专属",
-            "card_thumbnail_url": "/assets/thumbnail/louis_worry.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/louis_worry.webp"
         }
     ]
 }

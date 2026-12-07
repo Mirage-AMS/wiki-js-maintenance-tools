@@ -45,8 +45,8 @@
         "card_info_solo_mulligan": null,
         "card_package_info": "卡牌扩展包02",
         "card_match_info": "D",
-        "card_image_url": "/assets/image/deck_conventicle_dlc02_06.jpg",
-        "card_thumbnail_url": "/assets/thumbnail/card_dlc02_co_06.jpg",
+        "card_image_url": "/assets/image/deck_conventicle_dlc02_06.webp",
+        "card_thumbnail_url": "/assets/thumbnail/card_dlc02_co_06.webp",
         "card_basic_info": "中级 / 情报 / 技能",
         "card_element_marks": [],
         "card_element_mark_num": 0,
@@ -77,7 +77,7 @@
             "path": "/card/accessory/card_std_ac_01",
             "card_name": "烂草",
             "brief_description": "低级 / 植物",
-            "card_thumbnail_url": "/assets/thumbnail/rotten_grass.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/rotten_grass.webp"
         }
     ]
 }

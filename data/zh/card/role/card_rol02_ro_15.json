@@ -48,8 +48,8 @@
         "card_info_solo_mulligan": null,
         "card_package_info": "角色扩展包02",
         "card_match_info": "∞",
-        "card_image_url": "/assets/image/deck_role_info02_15.jpg",
-        "card_thumbnail_url": "/assets/thumbnail/arya_gift.jpg",
+        "card_image_url": "/assets/image/deck_role_info02_15.webp",
+        "card_thumbnail_url": "/assets/thumbnail/arya_gift.webp",
         "card_basic_info": "规则 / 专属",
         "card_element_marks": [],
         "card_element_mark_num": 0,
@@ -78,13 +78,13 @@
             "path": "/card/role/card_rol02_ri_07",
             "card_name": "艾丽娅，驯鹰人",
             "brief_description": "角色 / 专属",
-            "card_thumbnail_url": "/assets/thumbnail/role_intro_arya.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/role_intro_arya.webp"
         },
         {
             "path": "/card/role/card_rol02_ac_01",
             "card_name": "雏鹰",
             "brief_description": "低级 / 生物",
-            "card_thumbnail_url": "/assets/thumbnail/arya_eaglet.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/arya_eaglet.webp"
         }
     ]
 }

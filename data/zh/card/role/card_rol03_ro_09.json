@@ -54,8 +54,8 @@
         "card_info_solo_mulligan": "是",
         "card_package_info": "角色扩展包03",
         "card_match_info": "∞",
-        "card_image_url": "/assets/image/deck_role_info03_09.jpg",
-        "card_thumbnail_url": "/assets/thumbnail/card_rol03_ro_09.jpg",
+        "card_image_url": "/assets/image/deck_role_info03_09.webp",
+        "card_thumbnail_url": "/assets/thumbnail/card_rol03_ro_09.webp",
         "card_basic_info": "中级 / 情报 / 专属 · 技能",
         "card_element_marks": [],
         "card_element_mark_num": 0,
@@ -86,7 +86,7 @@
             "path": "/card/role/card_rol03_ri_04",
             "card_name": "伊尔嘉，极境织晶",
             "brief_description": "角色 / 专属",
-            "card_thumbnail_url": "/assets/thumbnail/card_rol03_ri_04.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/card_rol03_ri_04.webp"
         }
     ]
 }

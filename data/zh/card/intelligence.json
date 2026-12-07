@@ -19,7 +19,7 @@
                 "attribute": [
                     "技能"
                 ],
-                "image": "/assets/thumbnail/intelligence_1.jpg"
+                "image": "/assets/thumbnail/intelligence_1.webp"
             },
             {
                 "id": 2,
@@ -33,7 +33,7 @@
                 "attribute": [
                     "技能"
                 ],
-                "image": "/assets/thumbnail/make_public.jpg"
+                "image": "/assets/thumbnail/make_public.webp"
             },
             {
                 "id": 3,
@@ -47,7 +47,7 @@
                 "attribute": [
                     "技能"
                 ],
-                "image": "/assets/thumbnail/field_story.jpg"
+                "image": "/assets/thumbnail/field_story.webp"
             },
             {
                 "id": 4,
@@ -61,7 +61,7 @@
                 "attribute": [
                     "技能"
                 ],
-                "image": "/assets/thumbnail/cognitive_snap.jpg"
+                "image": "/assets/thumbnail/cognitive_snap.webp"
             },
             {
                 "id": 5,
@@ -75,7 +75,7 @@
                 "attribute": [
                     "技能"
                 ],
-                "image": "/assets/thumbnail/emergency.jpg"
+                "image": "/assets/thumbnail/emergency.webp"
             },
             {
                 "id": 6,
@@ -89,7 +89,7 @@
                 "attribute": [
                     "技能"
                 ],
-                "image": "/assets/thumbnail/hiding.jpg"
+                "image": "/assets/thumbnail/hiding.webp"
             },
             {
                 "id": 7,
@@ -103,7 +103,7 @@
                 "attribute": [
                     "技能"
                 ],
-                "image": "/assets/thumbnail/philosopher.jpg"
+                "image": "/assets/thumbnail/philosopher.webp"
             },
             {
                 "id": 8,
@@ -117,7 +117,7 @@
                 "attribute": [
                     "技能"
                 ],
-                "image": "/assets/thumbnail/fate_cheater.jpg"
+                "image": "/assets/thumbnail/fate_cheater.webp"
             },
             {
                 "id": 9,
@@ -131,7 +131,7 @@
                 "attribute": [
                     "技能"
                 ],
-                "image": "/assets/thumbnail/hunting_operations.jpg"
+                "image": "/assets/thumbnail/hunting_operations.webp"
             },
             {
                 "id": 10,
@@ -145,7 +145,7 @@
                 "attribute": [
                     "造物"
                 ],
-                "image": "/assets/thumbnail/poisoned_arrow.jpg"
+                "image": "/assets/thumbnail/poisoned_arrow.webp"
             },
             {
                 "id": 11,
@@ -159,7 +159,7 @@
                 "attribute": [
                     "造物"
                 ],
-                "image": "/assets/thumbnail/whale_oil.jpg"
+                "image": "/assets/thumbnail/whale_oil.webp"
             },
             {
                 "id": 12,
@@ -173,7 +173,7 @@
                 "attribute": [
                     "造物"
                 ],
-                "image": "/assets/thumbnail/map_tools.jpg"
+                "image": "/assets/thumbnail/map_tools.webp"
             },
             {
                 "id": 13,
@@ -187,7 +187,7 @@
                 "attribute": [
                     "造物"
                 ],
-                "image": "/assets/thumbnail/miner_gloves.jpg"
+                "image": "/assets/thumbnail/miner_gloves.webp"
             },
             {
                 "id": 14,
@@ -201,7 +201,7 @@
                 "attribute": [
                     "造物"
                 ],
-                "image": "/assets/thumbnail/collecting_tools.jpg"
+                "image": "/assets/thumbnail/collecting_tools.webp"
             },
             {
                 "id": 15,
@@ -215,7 +215,7 @@
                 "attribute": [
                     "造物"
                 ],
-                "image": "/assets/thumbnail/pipe_of_insight.jpg"
+                "image": "/assets/thumbnail/pipe_of_insight.webp"
             },
             {
                 "id": 16,
@@ -229,7 +229,7 @@
                 "attribute": [
                     "造物"
                 ],
-                "image": "/assets/thumbnail/potion_spring.jpg"
+                "image": "/assets/thumbnail/potion_spring.webp"
             },
             {
                 "id": 17,
@@ -243,7 +243,7 @@
                 "attribute": [
                     "造物"
                 ],
-                "image": "/assets/thumbnail/wand_of_time.jpg"
+                "image": "/assets/thumbnail/wand_of_time.webp"
             },
             {
                 "id": 18,
@@ -257,7 +257,7 @@
                 "attribute": [
                     "造物"
                 ],
-                "image": "/assets/thumbnail/shadow_cloak.jpg"
+                "image": "/assets/thumbnail/shadow_cloak.webp"
             },
             {
                 "id": 19,
@@ -271,7 +271,7 @@
                 "attribute": [
                     "法术"
                 ],
-                "image": "/assets/thumbnail/earth_spell.jpg"
+                "image": "/assets/thumbnail/earth_spell.webp"
             },
             {
                 "id": 20,
@@ -285,7 +285,7 @@
                 "attribute": [
                     "法术"
                 ],
-                "image": "/assets/thumbnail/water_wash.jpg"
+                "image": "/assets/thumbnail/water_wash.webp"
             },
             {
                 "id": 21,
@@ -299,7 +299,7 @@
                 "attribute": [
                     "法术"
                 ],
-                "image": "/assets/thumbnail/flame_spell.jpg"
+                "image": "/assets/thumbnail/flame_spell.webp"
             },
             {
                 "id": 22,
@@ -313,7 +313,7 @@
                 "attribute": [
                     "法术"
                 ],
-                "image": "/assets/thumbnail/wind_touch.jpg"
+                "image": "/assets/thumbnail/wind_touch.webp"
             },
             {
                 "id": 23,
@@ -327,7 +327,7 @@
                 "attribute": [
                     "法术"
                 ],
-                "image": "/assets/thumbnail/tornado.jpg"
+                "image": "/assets/thumbnail/tornado.webp"
             },
             {
                 "id": 24,
@@ -341,7 +341,7 @@
                 "attribute": [
                     "法术"
                 ],
-                "image": "/assets/thumbnail/retrieve_all.jpg"
+                "image": "/assets/thumbnail/retrieve_all.webp"
             },
             {
                 "id": 25,
@@ -355,7 +355,7 @@
                 "attribute": [
                     "法术"
                 ],
-                "image": "/assets/thumbnail/teleport_magic.jpg"
+                "image": "/assets/thumbnail/teleport_magic.webp"
             },
             {
                 "id": 26,
@@ -369,7 +369,7 @@
                 "attribute": [
                     "法术"
                 ],
-                "image": "/assets/thumbnail/lava_spell.jpg"
+                "image": "/assets/thumbnail/lava_spell.webp"
             },
             {
                 "id": 27,
@@ -383,7 +383,7 @@
                 "attribute": [
                     "法术"
                 ],
-                "image": "/assets/thumbnail/beyond_ether.jpg"
+                "image": "/assets/thumbnail/beyond_ether.webp"
             },
             {
                 "id": 28,
@@ -395,7 +395,7 @@
                     "事件"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/pearl_finder.jpg"
+                "image": "/assets/thumbnail/pearl_finder.webp"
             },
             {
                 "id": 29,
@@ -407,7 +407,7 @@
                     "事件"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/speech.jpg"
+                "image": "/assets/thumbnail/speech.webp"
             },
             {
                 "id": 30,
@@ -419,7 +419,7 @@
                     "事件"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/arrest.jpg"
+                "image": "/assets/thumbnail/arrest.webp"
             },
             {
                 "id": 31,
@@ -433,7 +433,7 @@
                 "attribute": [
                     "技能"
                 ],
-                "image": "/assets/thumbnail/intelligence_2.jpg"
+                "image": "/assets/thumbnail/intelligence_2.webp"
             },
             {
                 "id": 32,
@@ -447,7 +447,7 @@
                 "attribute": [
                     "技能"
                 ],
-                "image": "/assets/thumbnail/eavesdrop.jpg"
+                "image": "/assets/thumbnail/eavesdrop.webp"
             },
             {
                 "id": 33,
@@ -461,7 +461,7 @@
                 "attribute": [
                     "技能"
                 ],
-                "image": "/assets/thumbnail/bistro_bet.jpg"
+                "image": "/assets/thumbnail/bistro_bet.webp"
             },
             {
                 "id": 34,
@@ -475,7 +475,7 @@
                 "attribute": [
                     "技能"
                 ],
-                "image": "/assets/thumbnail/intelligence_3.jpg"
+                "image": "/assets/thumbnail/intelligence_3.webp"
             },
             {
                 "id": 35,
@@ -489,7 +489,7 @@
                 "attribute": [
                     "技能"
                 ],
-                "image": "/assets/thumbnail/investment.jpg"
+                "image": "/assets/thumbnail/investment.webp"
             },
             {
                 "id": 36,
@@ -503,7 +503,7 @@
                 "attribute": [
                     "技能"
                 ],
-                "image": "/assets/thumbnail/intelligence_filter.jpg"
+                "image": "/assets/thumbnail/intelligence_filter.webp"
             },
             {
                 "id": 37,
@@ -517,7 +517,7 @@
                 "attribute": [
                     "技能"
                 ],
-                "image": "/assets/thumbnail/scope_team.jpg"
+                "image": "/assets/thumbnail/scope_team.webp"
             },
             {
                 "id": 38,
@@ -531,7 +531,7 @@
                 "attribute": [
                     "技能"
                 ],
-                "image": "/assets/thumbnail/advance_troops.jpg"
+                "image": "/assets/thumbnail/advance_troops.webp"
             },
             {
                 "id": 39,
@@ -545,7 +545,7 @@
                 "attribute": [
                     "技能"
                 ],
-                "image": "/assets/thumbnail/gang_leader.jpg"
+                "image": "/assets/thumbnail/gang_leader.webp"
             },
             {
                 "id": 40,
@@ -559,7 +559,7 @@
                 "attribute": [
                     "造物"
                 ],
-                "image": "/assets/thumbnail/mining_pick.jpg"
+                "image": "/assets/thumbnail/mining_pick.webp"
             },
             {
                 "id": 41,
@@ -573,7 +573,7 @@
                 "attribute": [
                     "造物"
                 ],
-                "image": "/assets/thumbnail/miners_lamp.jpg"
+                "image": "/assets/thumbnail/miners_lamp.webp"
             },
             {
                 "id": 42,
@@ -587,7 +587,7 @@
                 "attribute": [
                     "造物"
                 ],
-                "image": "/assets/thumbnail/amulet.jpg"
+                "image": "/assets/thumbnail/amulet.webp"
             },
             {
                 "id": 43,
@@ -601,7 +601,7 @@
                 "attribute": [
                     "造物"
                 ],
-                "image": "/assets/thumbnail/divination_staff.jpg"
+                "image": "/assets/thumbnail/divination_staff.webp"
             },
             {
                 "id": 44,
@@ -615,7 +615,7 @@
                 "attribute": [
                     "造物"
                 ],
-                "image": "/assets/thumbnail/revelator.jpg"
+                "image": "/assets/thumbnail/revelator.webp"
             },
             {
                 "id": 45,
@@ -629,7 +629,7 @@
                 "attribute": [
                     "造物"
                 ],
-                "image": "/assets/thumbnail/potion_beast.jpg"
+                "image": "/assets/thumbnail/potion_beast.webp"
             },
             {
                 "id": 46,
@@ -643,7 +643,7 @@
                 "attribute": [
                     "造物"
                 ],
-                "image": "/assets/thumbnail/clawed_staff.jpg"
+                "image": "/assets/thumbnail/clawed_staff.webp"
             },
             {
                 "id": 47,
@@ -657,7 +657,7 @@
                 "attribute": [
                     "造物"
                 ],
-                "image": "/assets/thumbnail/starter.jpg"
+                "image": "/assets/thumbnail/starter.webp"
             },
             {
                 "id": 48,
@@ -671,7 +671,7 @@
                 "attribute": [
                     "造物"
                 ],
-                "image": "/assets/thumbnail/spell_book.jpg"
+                "image": "/assets/thumbnail/spell_book.webp"
             },
             {
                 "id": 49,
@@ -685,7 +685,7 @@
                 "attribute": [
                     "法术"
                 ],
-                "image": "/assets/thumbnail/earth_shake.jpg"
+                "image": "/assets/thumbnail/earth_shake.webp"
             },
             {
                 "id": 50,
@@ -699,7 +699,7 @@
                 "attribute": [
                     "法术"
                 ],
-                "image": "/assets/thumbnail/water_wash_2.jpg"
+                "image": "/assets/thumbnail/water_wash_2.webp"
             },
             {
                 "id": 51,
@@ -713,7 +713,7 @@
                 "attribute": [
                     "法术"
                 ],
-                "image": "/assets/thumbnail/fire_ignite.jpg"
+                "image": "/assets/thumbnail/fire_ignite.webp"
             },
             {
                 "id": 52,
@@ -727,7 +727,7 @@
                 "attribute": [
                     "法术"
                 ],
-                "image": "/assets/thumbnail/wind_rythem.jpg"
+                "image": "/assets/thumbnail/wind_rythem.webp"
             },
             {
                 "id": 53,
@@ -741,7 +741,7 @@
                 "attribute": [
                     "法术"
                 ],
-                "image": "/assets/thumbnail/natural_power.jpg"
+                "image": "/assets/thumbnail/natural_power.webp"
             },
             {
                 "id": 54,
@@ -755,7 +755,7 @@
                 "attribute": [
                     "法术"
                 ],
-                "image": "/assets/thumbnail/card_std02_co_24.jpg"
+                "image": "/assets/thumbnail/card_std02_co_24.webp"
             },
             {
                 "id": 55,
@@ -769,7 +769,7 @@
                 "attribute": [
                     "法术"
                 ],
-                "image": "/assets/thumbnail/infinite_inflame.jpg"
+                "image": "/assets/thumbnail/infinite_inflame.webp"
             },
             {
                 "id": 56,
@@ -783,7 +783,7 @@
                 "attribute": [
                     "法术"
                 ],
-                "image": "/assets/thumbnail/ebb_tide.jpg"
+                "image": "/assets/thumbnail/ebb_tide.webp"
             },
             {
                 "id": 57,
@@ -797,7 +797,7 @@
                 "attribute": [
                     "法术"
                 ],
-                "image": "/assets/thumbnail/lightning_spell.jpg"
+                "image": "/assets/thumbnail/lightning_spell.webp"
             },
             {
                 "id": 58,
@@ -809,7 +809,7 @@
                     "事件"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/strange_news.jpg"
+                "image": "/assets/thumbnail/strange_news.webp"
             },
             {
                 "id": 59,
@@ -821,7 +821,7 @@
                     "事件"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/knowledge_seller.jpg"
+                "image": "/assets/thumbnail/knowledge_seller.webp"
             },
             {
                 "id": 60,
@@ -833,7 +833,7 @@
                     "事件"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/gate_guard.jpg"
+                "image": "/assets/thumbnail/gate_guard.webp"
             },
             {
                 "id": 61,
@@ -847,7 +847,7 @@
                 "attribute": [
                     "技能"
                 ],
-                "image": "/assets/thumbnail/dlc01_intelligence_intermediary.jpg"
+                "image": "/assets/thumbnail/dlc01_intelligence_intermediary.webp"
             },
             {
                 "id": 62,
@@ -861,7 +861,7 @@
                 "attribute": [
                     "技能"
                 ],
-                "image": "/assets/thumbnail/dlc01_prophet.jpg"
+                "image": "/assets/thumbnail/dlc01_prophet.webp"
             },
             {
                 "id": 63,
@@ -875,7 +875,7 @@
                 "attribute": [
                     "技能"
                 ],
-                "image": "/assets/thumbnail/dlc01_wilderness_survival.jpg"
+                "image": "/assets/thumbnail/dlc01_wilderness_survival.webp"
             },
             {
                 "id": 64,
@@ -889,7 +889,7 @@
                 "attribute": [
                     "技能"
                 ],
-                "image": "/assets/thumbnail/dlc01_irregulars.jpg"
+                "image": "/assets/thumbnail/dlc01_irregulars.webp"
             },
             {
                 "id": 65,
@@ -903,7 +903,7 @@
                 "attribute": [
                     "技能"
                 ],
-                "image": "/assets/thumbnail/dlc01_animal_taming.jpg"
+                "image": "/assets/thumbnail/dlc01_animal_taming.webp"
             },
             {
                 "id": 66,
@@ -917,7 +917,7 @@
                 "attribute": [
                     "技能"
                 ],
-                "image": "/assets/thumbnail/dlc01_essence_extraction.jpg"
+                "image": "/assets/thumbnail/dlc01_essence_extraction.webp"
             },
             {
                 "id": 67,
@@ -931,7 +931,7 @@
                 "attribute": [
                     "技能"
                 ],
-                "image": "/assets/thumbnail/dlc01_accumulate_steadily.jpg"
+                "image": "/assets/thumbnail/dlc01_accumulate_steadily.webp"
             },
             {
                 "id": 68,
@@ -945,7 +945,7 @@
                 "attribute": [
                     "技能"
                 ],
-                "image": "/assets/thumbnail/dlc01_refine_on.jpg"
+                "image": "/assets/thumbnail/dlc01_refine_on.webp"
             },
             {
                 "id": 69,
@@ -959,7 +959,7 @@
                 "attribute": [
                     "技能"
                 ],
-                "image": "/assets/thumbnail/dlc01_medieval_gang.jpg"
+                "image": "/assets/thumbnail/dlc01_medieval_gang.webp"
             },
             {
                 "id": 70,
@@ -973,7 +973,7 @@
                 "attribute": [
                     "造物"
                 ],
-                "image": "/assets/thumbnail/dlc01_wisdom_tree.jpg"
+                "image": "/assets/thumbnail/dlc01_wisdom_tree.webp"
             },
             {
                 "id": 71,
@@ -987,7 +987,7 @@
                 "attribute": [
                     "造物"
                 ],
-                "image": "/assets/thumbnail/dlc01_book_of_sand.jpg"
+                "image": "/assets/thumbnail/dlc01_book_of_sand.webp"
             },
             {
                 "id": 72,
@@ -1001,7 +1001,7 @@
                 "attribute": [
                     "造物"
                 ],
-                "image": "/assets/thumbnail/dlc01_patent.jpg"
+                "image": "/assets/thumbnail/dlc01_patent.webp"
             },
             {
                 "id": 73,
@@ -1015,7 +1015,7 @@
                 "attribute": [
                     "造物"
                 ],
-                "image": "/assets/thumbnail/dlc01_principle_of_arcane_magic.jpg"
+                "image": "/assets/thumbnail/dlc01_principle_of_arcane_magic.webp"
             },
             {
                 "id": 74,
@@ -1029,7 +1029,7 @@
                 "attribute": [
                     "造物"
                 ],
-                "image": "/assets/thumbnail/card_dlc01_co_14.jpg"
+                "image": "/assets/thumbnail/card_dlc01_co_14.webp"
             },
             {
                 "id": 75,
@@ -1043,7 +1043,7 @@
                 "attribute": [
                     "造物"
                 ],
-                "image": "/assets/thumbnail/dlc01_potion_of_mysterious_02.jpg"
+                "image": "/assets/thumbnail/dlc01_potion_of_mysterious_02.webp"
             },
             {
                 "id": 76,
@@ -1057,7 +1057,7 @@
                 "attribute": [
                     "造物"
                 ],
-                "image": "/assets/thumbnail/dlc01_cocoon_of_time.jpg"
+                "image": "/assets/thumbnail/dlc01_cocoon_of_time.webp"
             },
             {
                 "id": 77,
@@ -1071,7 +1071,7 @@
                 "attribute": [
                     "造物"
                 ],
-                "image": "/assets/thumbnail/dlc01_devils_covenant.jpg"
+                "image": "/assets/thumbnail/dlc01_devils_covenant.webp"
             },
             {
                 "id": 78,
@@ -1085,7 +1085,7 @@
                 "attribute": [
                     "造物"
                 ],
-                "image": "/assets/thumbnail/dlc01_devine_secret_edict_02.jpg"
+                "image": "/assets/thumbnail/dlc01_devine_secret_edict_02.webp"
             },
             {
                 "id": 79,
@@ -1099,7 +1099,7 @@
                 "attribute": [
                     "法术"
                 ],
-                "image": "/assets/thumbnail/dlc01_land_dry.jpg"
+                "image": "/assets/thumbnail/dlc01_land_dry.webp"
             },
             {
                 "id": 80,
@@ -1113,7 +1113,7 @@
                 "attribute": [
                     "法术"
                 ],
-                "image": "/assets/thumbnail/dlc01_rainy_season.jpg"
+                "image": "/assets/thumbnail/dlc01_rainy_season.webp"
             },
             {
                 "id": 81,
@@ -1127,7 +1127,7 @@
                 "attribute": [
                     "法术"
                 ],
-                "image": "/assets/thumbnail/dlc01_fire_region.jpg"
+                "image": "/assets/thumbnail/dlc01_fire_region.webp"
             },
             {
                 "id": 82,
@@ -1141,7 +1141,7 @@
                 "attribute": [
                     "法术"
                 ],
-                "image": "/assets/thumbnail/dlc01_wind_whisper.jpg"
+                "image": "/assets/thumbnail/dlc01_wind_whisper.webp"
             },
             {
                 "id": 83,
@@ -1155,7 +1155,7 @@
                 "attribute": [
                     "法术"
                 ],
-                "image": "/assets/thumbnail/dlc01_life_drain.jpg"
+                "image": "/assets/thumbnail/dlc01_life_drain.webp"
             },
             {
                 "id": 84,
@@ -1169,7 +1169,7 @@
                 "attribute": [
                     "法术"
                 ],
-                "image": "/assets/thumbnail/dlc01_wind_blade.jpg"
+                "image": "/assets/thumbnail/dlc01_wind_blade.webp"
             },
             {
                 "id": 85,
@@ -1183,7 +1183,7 @@
                 "attribute": [
                     "法术"
                 ],
-                "image": "/assets/thumbnail/dlc01_meditation.jpg"
+                "image": "/assets/thumbnail/dlc01_meditation.webp"
             },
             {
                 "id": 86,
@@ -1197,7 +1197,7 @@
                 "attribute": [
                     "法术"
                 ],
-                "image": "/assets/thumbnail/dlc01_consciousness_engulfs.jpg"
+                "image": "/assets/thumbnail/dlc01_consciousness_engulfs.webp"
             },
             {
                 "id": 87,
@@ -1211,7 +1211,7 @@
                 "attribute": [
                     "法术"
                 ],
-                "image": "/assets/thumbnail/dlc01_alchemy.jpg"
+                "image": "/assets/thumbnail/dlc01_alchemy.webp"
             },
             {
                 "id": 88,
@@ -1223,7 +1223,7 @@
                     "事件"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/dlc01_new_store.jpg"
+                "image": "/assets/thumbnail/dlc01_new_store.webp"
             },
             {
                 "id": 89,
@@ -1235,7 +1235,7 @@
                     "事件"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/dlc01_element_tide.jpg"
+                "image": "/assets/thumbnail/dlc01_element_tide.webp"
             },
             {
                 "id": 90,
@@ -1247,7 +1247,7 @@
                     "事件"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/dlc01_element_stillness.jpg"
+                "image": "/assets/thumbnail/dlc01_element_stillness.webp"
             },
             {
                 "id": 91,
@@ -1261,7 +1261,7 @@
                 "attribute": [
                     "技能"
                 ],
-                "image": "/assets/thumbnail/card_dlc02_co_01.jpg"
+                "image": "/assets/thumbnail/card_dlc02_co_01.webp"
             },
             {
                 "id": 92,
@@ -1275,7 +1275,7 @@
                 "attribute": [
                     "技能"
                 ],
-                "image": "/assets/thumbnail/card_dlc02_co_02.jpg"
+                "image": "/assets/thumbnail/card_dlc02_co_02.webp"
             },
             {
                 "id": 93,
@@ -1289,7 +1289,7 @@
                 "attribute": [
                     "技能"
                 ],
-                "image": "/assets/thumbnail/card_dlc02_co_03.jpg"
+                "image": "/assets/thumbnail/card_dlc02_co_03.webp"
             },
             {
                 "id": 94,
@@ -1303,7 +1303,7 @@
                 "attribute": [
                     "技能"
                 ],
-                "image": "/assets/thumbnail/card_dlc02_co_04.jpg"
+                "image": "/assets/thumbnail/card_dlc02_co_04.webp"
             },
             {
                 "id": 95,
@@ -1317,7 +1317,7 @@
                 "attribute": [
                     "技能"
                 ],
-                "image": "/assets/thumbnail/card_dlc02_co_05.jpg"
+                "image": "/assets/thumbnail/card_dlc02_co_05.webp"
             },
             {
                 "id": 96,
@@ -1331,7 +1331,7 @@
                 "attribute": [
                     "技能"
                 ],
-                "image": "/assets/thumbnail/card_dlc02_co_06.jpg"
+                "image": "/assets/thumbnail/card_dlc02_co_06.webp"
             },
             {
                 "id": 97,
@@ -1345,7 +1345,7 @@
                 "attribute": [
                     "技能"
                 ],
-                "image": "/assets/thumbnail/card_dlc02_co_07.jpg"
+                "image": "/assets/thumbnail/card_dlc02_co_07.webp"
             },
             {
                 "id": 98,
@@ -1359,7 +1359,7 @@
                 "attribute": [
                     "技能"
                 ],
-                "image": "/assets/thumbnail/card_dlc02_co_08.jpg"
+                "image": "/assets/thumbnail/card_dlc02_co_08.webp"
             },
             {
                 "id": 99,
@@ -1373,7 +1373,7 @@
                 "attribute": [
                     "技能"
                 ],
-                "image": "/assets/thumbnail/card_dlc02_co_09.jpg"
+                "image": "/assets/thumbnail/card_dlc02_co_09.webp"
             },
             {
                 "id": 100,
@@ -1387,7 +1387,7 @@
                 "attribute": [
                     "造物"
                 ],
-                "image": "/assets/thumbnail/card_dlc02_co_10.jpg"
+                "image": "/assets/thumbnail/card_dlc02_co_10.webp"
             },
             {
                 "id": 101,
@@ -1401,7 +1401,7 @@
                 "attribute": [
                     "造物"
                 ],
-                "image": "/assets/thumbnail/card_dlc02_co_11.jpg"
+                "image": "/assets/thumbnail/card_dlc02_co_11.webp"
             },
             {
                 "id": 102,
@@ -1415,7 +1415,7 @@
                 "attribute": [
                     "造物"
                 ],
-                "image": "/assets/thumbnail/card_dlc02_co_12.jpg"
+                "image": "/assets/thumbnail/card_dlc02_co_12.webp"
             },
             {
                 "id": 103,
@@ -1429,7 +1429,7 @@
                 "attribute": [
                     "造物"
                 ],
-                "image": "/assets/thumbnail/card_dlc02_co_13.jpg"
+                "image": "/assets/thumbnail/card_dlc02_co_13.webp"
             },
             {
                 "id": 104,
@@ -1443,7 +1443,7 @@
                 "attribute": [
                     "造物"
                 ],
-                "image": "/assets/thumbnail/card_dlc02_co_14.jpg"
+                "image": "/assets/thumbnail/card_dlc02_co_14.webp"
             },
             {
                 "id": 105,
@@ -1457,7 +1457,7 @@
                 "attribute": [
                     "造物"
                 ],
-                "image": "/assets/thumbnail/card_dlc02_co_15.jpg"
+                "image": "/assets/thumbnail/card_dlc02_co_15.webp"
             },
             {
                 "id": 106,
@@ -1471,7 +1471,7 @@
                 "attribute": [
                     "造物"
                 ],
-                "image": "/assets/thumbnail/card_dlc02_co_16.jpg"
+                "image": "/assets/thumbnail/card_dlc02_co_16.webp"
             },
             {
                 "id": 107,
@@ -1485,7 +1485,7 @@
                 "attribute": [
                     "造物"
                 ],
-                "image": "/assets/thumbnail/card_dlc02_co_17.jpg"
+                "image": "/assets/thumbnail/card_dlc02_co_17.webp"
             },
             {
                 "id": 108,
@@ -1499,7 +1499,7 @@
                 "attribute": [
                     "造物"
                 ],
-                "image": "/assets/thumbnail/card_dlc02_co_18.jpg"
+                "image": "/assets/thumbnail/card_dlc02_co_18.webp"
             },
             {
                 "id": 109,
@@ -1513,7 +1513,7 @@
                 "attribute": [
                     "法术"
                 ],
-                "image": "/assets/thumbnail/card_dlc02_co_19.jpg"
+                "image": "/assets/thumbnail/card_dlc02_co_19.webp"
             },
             {
                 "id": 110,
@@ -1527,7 +1527,7 @@
                 "attribute": [
                     "法术"
                 ],
-                "image": "/assets/thumbnail/card_dlc02_co_20.jpg"
+                "image": "/assets/thumbnail/card_dlc02_co_20.webp"
             },
             {
                 "id": 111,
@@ -1541,7 +1541,7 @@
                 "attribute": [
                     "法术"
                 ],
-                "image": "/assets/thumbnail/card_dlc02_co_21.jpg"
+                "image": "/assets/thumbnail/card_dlc02_co_21.webp"
             },
             {
                 "id": 112,
@@ -1555,7 +1555,7 @@
                 "attribute": [
                     "法术"
                 ],
-                "image": "/assets/thumbnail/card_dlc02_co_22.jpg"
+                "image": "/assets/thumbnail/card_dlc02_co_22.webp"
             },
             {
                 "id": 113,
@@ -1569,7 +1569,7 @@
                 "attribute": [
                     "法术"
                 ],
-                "image": "/assets/thumbnail/card_dlc02_co_23.jpg"
+                "image": "/assets/thumbnail/card_dlc02_co_23.webp"
             },
             {
                 "id": 114,
@@ -1583,7 +1583,7 @@
                 "attribute": [
                     "法术"
                 ],
-                "image": "/assets/thumbnail/card_dlc02_co_24.jpg"
+                "image": "/assets/thumbnail/card_dlc02_co_24.webp"
             },
             {
                 "id": 115,
@@ -1597,7 +1597,7 @@
                 "attribute": [
                     "法术"
                 ],
-                "image": "/assets/thumbnail/card_dlc02_co_25.jpg"
+                "image": "/assets/thumbnail/card_dlc02_co_25.webp"
             },
             {
                 "id": 116,
@@ -1611,7 +1611,7 @@
                 "attribute": [
                     "法术"
                 ],
-                "image": "/assets/thumbnail/card_dlc02_co_26.jpg"
+                "image": "/assets/thumbnail/card_dlc02_co_26.webp"
             },
             {
                 "id": 117,
@@ -1625,7 +1625,7 @@
                 "attribute": [
                     "法术"
                 ],
-                "image": "/assets/thumbnail/card_dlc02_co_27.jpg"
+                "image": "/assets/thumbnail/card_dlc02_co_27.webp"
             },
             {
                 "id": 118,
@@ -1637,7 +1637,7 @@
                     "事件"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/card_dlc02_co_28.jpg"
+                "image": "/assets/thumbnail/card_dlc02_co_28.webp"
             },
             {
                 "id": 119,
@@ -1649,7 +1649,7 @@
                     "事件"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/card_dlc02_co_29.jpg"
+                "image": "/assets/thumbnail/card_dlc02_co_29.webp"
             },
             {
                 "id": 120,
@@ -1661,7 +1661,7 @@
                     "事件"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/card_dlc02_co_30.jpg"
+                "image": "/assets/thumbnail/card_dlc02_co_30.webp"
             }
         ]
     }

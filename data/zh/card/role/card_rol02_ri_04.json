@@ -38,8 +38,8 @@
         "card_info_element_tooltip": null,
         "card_package_info": "角色扩展包02",
         "card_match_info": "∞",
-        "card_image_url": "/assets/image/deck_role_intro02_04.jpg",
-        "card_thumbnail_url": "/assets/thumbnail/role_intro_laylana.jpg",
+        "card_image_url": "/assets/image/deck_role_intro02_04.webp",
+        "card_thumbnail_url": "/assets/thumbnail/role_intro_laylana.webp",
         "card_basic_info": "角色 / 专属",
         "card_element_marks": [],
         "card_element_mark_num": 0,
@@ -68,13 +68,13 @@
             "path": "/card/role/card_rol02_ro_09",
             "card_name": "丰饶祈愿",
             "brief_description": "低级 / 情报 / 专属 · 法术",
-            "card_thumbnail_url": "/assets/thumbnail/pray_for_abundant.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/pray_for_abundant.webp"
         },
         {
             "path": "/card/role/card_rol02_ro_10",
             "card_name": "虔敬花冠",
             "brief_description": "中级 / 情报 / 专属 · 造物",
-            "card_thumbnail_url": "/assets/thumbnail/flower_crown.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/flower_crown.webp"
         }
     ]
 }

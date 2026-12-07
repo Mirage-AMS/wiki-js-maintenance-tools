@@ -38,8 +38,8 @@
         "card_info_element_tooltip": null,
         "card_package_info": "角色扩展包02",
         "card_match_info": "∞",
-        "card_image_url": "/assets/image/deck_role_intro02_12.jpg",
-        "card_thumbnail_url": "/assets/thumbnail/role_intro_kasim.jpg",
+        "card_image_url": "/assets/image/deck_role_intro02_12.webp",
+        "card_thumbnail_url": "/assets/thumbnail/role_intro_kasim.webp",
         "card_basic_info": "角色 / 专属",
         "card_element_marks": [],
         "card_element_mark_num": 0,
@@ -68,13 +68,13 @@
             "path": "/card/role/card_rol02_ro_24",
             "card_name": "芝麻开门",
             "brief_description": "低级 / 情报 / 专属 · 法术",
-            "card_thumbnail_url": "/assets/thumbnail/kasim_open_sesame.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/kasim_open_sesame.webp"
         },
         {
             "path": "/card/role/card_rol02_ro_25",
             "card_name": "铤而走险",
             "brief_description": "中级 / 情报 / 专属 · 技能",
-            "card_thumbnail_url": "/assets/thumbnail/kasim_take_risk.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/kasim_take_risk.webp"
         }
     ]
 }

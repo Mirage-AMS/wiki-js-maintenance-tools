@@ -41,8 +41,8 @@
         "card_info_solo_mulligan": null,
         "card_package_info": "角色扩展包03",
         "card_match_info": "∞",
-        "card_image_url": "/assets/image/deck_role_info03_16.jpg",
-        "card_thumbnail_url": "/assets/thumbnail/card_rol03_ro_16.jpg",
+        "card_image_url": "/assets/image/deck_role_info03_16.webp",
+        "card_thumbnail_url": "/assets/thumbnail/card_rol03_ro_16.webp",
         "card_basic_info": "中级 / 情报 / 专属 · 技能",
         "card_element_marks": [],
         "card_element_mark_num": 0,
@@ -73,7 +73,7 @@
             "path": "/card/role/card_rol03_ri_08",
             "card_name": "伊芙琳，星罗占影",
             "brief_description": "角色 / 专属",
-            "card_thumbnail_url": "/assets/thumbnail/card_rol03_ri_08.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/card_rol03_ri_08.webp"
         }
     ]
 }

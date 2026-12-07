@@ -38,8 +38,8 @@
         "card_info_element_tooltip": null,
         "card_package_info": "角色扩展包02",
         "card_match_info": "∞",
-        "card_image_url": "/assets/image/deck_role_intro02_02.jpg",
-        "card_thumbnail_url": "/assets/thumbnail/role_intro_lion.jpg",
+        "card_image_url": "/assets/image/deck_role_intro02_02.webp",
+        "card_thumbnail_url": "/assets/thumbnail/role_intro_lion.webp",
         "card_basic_info": "角色 / 专属",
         "card_element_marks": [],
         "card_element_mark_num": 0,
@@ -68,25 +68,25 @@
             "path": "/card/role/card_rol02_ro_03",
             "card_name": "试剑真知",
             "brief_description": "低级 / 情报 / 专属 · 技能",
-            "card_thumbnail_url": "/assets/thumbnail/blade_test.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/blade_test.webp"
         },
         {
             "path": "/card/role/card_rol02_ro_04",
             "card_name": "剑心·浪游",
             "brief_description": "中级 / 情报 / 专属 · 造物",
-            "card_thumbnail_url": "/assets/thumbnail/blade_roger.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/blade_roger.webp"
         },
         {
             "path": "/card/role/card_rol02_ro_05",
             "card_name": "剑心·勇武",
             "brief_description": "中级 / 情报 / 专属 · 造物",
-            "card_thumbnail_url": "/assets/thumbnail/blade_bravery.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/blade_bravery.webp"
         },
         {
             "path": "/card/role/card_rol02_ro_06",
             "card_name": "剑心·统领",
             "brief_description": "中级 / 情报 / 专属 · 造物",
-            "card_thumbnail_url": "/assets/thumbnail/blade_leadership.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/blade_leadership.webp"
         }
     ]
 }

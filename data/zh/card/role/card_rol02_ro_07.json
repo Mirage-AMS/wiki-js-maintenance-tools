@@ -45,8 +45,8 @@
         "card_info_solo_mulligan": null,
         "card_package_info": "角色扩展包02",
         "card_match_info": "∞",
-        "card_image_url": "/assets/image/deck_role_info02_07.jpg",
-        "card_thumbnail_url": "/assets/thumbnail/archon_skill.jpg",
+        "card_image_url": "/assets/image/deck_role_info02_07.webp",
+        "card_thumbnail_url": "/assets/thumbnail/archon_skill.webp",
         "card_basic_info": "低级 / 事件 / 专属",
         "card_element_marks": [],
         "card_element_mark_num": 0,
@@ -75,31 +75,31 @@
             "path": "/card/role/card_rol02_ri_03",
             "card_name": "艾尔弗里德，大展宏图",
             "brief_description": "角色 / 专属",
-            "card_thumbnail_url": "/assets/thumbnail/role_intro_archon.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/role_intro_archon.webp"
         },
         {
             "path": "/card/intelligence/card_std01_co_28",
             "card_name": "沧海遗珠",
             "brief_description": "低级 / 事件",
-            "card_thumbnail_url": "/assets/thumbnail/pearl_finder.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/pearl_finder.webp"
         },
         {
             "path": "/card/intelligence/card_std01_co_29",
             "card_name": "赞助游说",
             "brief_description": "低级 / 事件",
-            "card_thumbnail_url": "/assets/thumbnail/speech.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/speech.webp"
         },
         {
             "path": "/card/intelligence/card_std02_co_28",
             "card_name": "彼端奇闻",
             "brief_description": "低级 / 事件",
-            "card_thumbnail_url": "/assets/thumbnail/strange_news.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/strange_news.webp"
         },
         {
             "path": "/card/intelligence/card_std02_co_29",
             "card_name": "独家秘闻",
             "brief_description": "低级 / 事件",
-            "card_thumbnail_url": "/assets/thumbnail/knowledge_seller.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/knowledge_seller.webp"
         }
     ]
 }

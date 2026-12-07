@@ -39,8 +39,8 @@
         "card_info_solo_mulligan": "是",
         "card_package_info": "卡牌扩展包02",
         "card_match_info": "D",
-        "card_image_url": "/assets/image/deck_market_dlc02_07.jpg",
-        "card_thumbnail_url": "/assets/thumbnail/card_dlc02_ma_07.jpg",
+        "card_image_url": "/assets/image/deck_market_dlc02_07.webp",
+        "card_thumbnail_url": "/assets/thumbnail/card_dlc02_ma_07.webp",
         "card_basic_info": "低级 / 生物",
         "card_element_marks": [
             "${eE01}",

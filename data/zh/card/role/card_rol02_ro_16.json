@@ -51,8 +51,8 @@
         "card_info_solo_mulligan": null,
         "card_package_info": "角色扩展包02",
         "card_match_info": "∞",
-        "card_image_url": "/assets/image/deck_role_info02_16.jpg",
-        "card_thumbnail_url": "/assets/thumbnail/carlos_spell_book.jpg",
+        "card_image_url": "/assets/image/deck_role_info02_16.webp",
+        "card_thumbnail_url": "/assets/thumbnail/carlos_spell_book.webp",
         "card_basic_info": "低级 / 情报 / 专属 · 造物",
         "card_element_marks": [],
         "card_element_mark_num": 0,
@@ -83,7 +83,7 @@
             "path": "/card/role/card_rol02_ri_08",
             "card_name": "卡洛斯，万咒环身",
             "brief_description": "角色 / 专属",
-            "card_thumbnail_url": "/assets/thumbnail/role_intro_carlos.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/role_intro_carlos.webp"
         }
     ]
 }

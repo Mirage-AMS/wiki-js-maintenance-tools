@@ -39,8 +39,8 @@
         "card_info_solo_mulligan": null,
         "card_package_info": "角色扩展包01",
         "card_match_info": "∞",
-        "card_image_url": "/assets/image/deck_accessory_std_03.jpg",
-        "card_thumbnail_url": "/assets/thumbnail/potion_holy_water.jpg",
+        "card_image_url": "/assets/image/deck_accessory_std_03.webp",
+        "card_thumbnail_url": "/assets/thumbnail/potion_holy_water.webp",
         "card_basic_info": "低级 / 造物",
         "card_element_marks": [],
         "card_element_mark_num": 0,
@@ -67,7 +67,7 @@
             "path": "/card/role/card_rol01_ro_23",
             "card_name": "圣泉赐福",
             "brief_description": "低级 / 情报 / 专属 · 法术",
-            "card_thumbnail_url": "/assets/thumbnail/phyllis_spring.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/phyllis_spring.webp"
         }
     ]
 }

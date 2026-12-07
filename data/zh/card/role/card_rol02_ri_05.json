@@ -38,8 +38,8 @@
         "card_info_element_tooltip": null,
         "card_package_info": "角色扩展包02",
         "card_match_info": "∞",
-        "card_image_url": "/assets/image/deck_role_intro02_05.jpg",
-        "card_thumbnail_url": "/assets/thumbnail/role_intro_eugenie.jpg",
+        "card_image_url": "/assets/image/deck_role_intro02_05.webp",
+        "card_thumbnail_url": "/assets/thumbnail/role_intro_eugenie.webp",
         "card_basic_info": "角色 / 专属",
         "card_element_marks": [],
         "card_element_mark_num": 0,
@@ -68,13 +68,13 @@
             "path": "/card/role/card_rol02_ro_11",
             "card_name": "独具匠心",
             "brief_description": "中级 / 情报 / 专属 · 技能",
-            "card_thumbnail_url": "/assets/thumbnail/eugenie_invention.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/eugenie_invention.webp"
         },
         {
             "path": "/card/role/card_rol02_ro_12",
             "card_name": "勒菲弗巧械铺",
             "brief_description": "中级 / 情报 / 专属 · 造物",
-            "card_thumbnail_url": "/assets/thumbnail/eugenie_workshop.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/eugenie_workshop.webp"
         }
     ]
 }

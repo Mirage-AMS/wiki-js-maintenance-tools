@@ -52,8 +52,8 @@
         "card_info_solo_mulligan": null,
         "card_package_info": "卡牌扩展包02",
         "card_match_info": "D",
-        "card_image_url": "/assets/image/deck_accessory_std_04.jpg",
-        "card_thumbnail_url": "/assets/thumbnail/card_dlc02_ac_01.jpg",
+        "card_image_url": "/assets/image/deck_accessory_std_04.webp",
+        "card_thumbnail_url": "/assets/thumbnail/card_dlc02_ac_01.webp",
         "card_basic_info": "低级 / 造物",
         "card_element_marks": [],
         "card_element_mark_num": 0,
@@ -80,7 +80,7 @@
             "path": "/card/intelligence/card_dlc02_co_26",
             "card_name": "魔偶行军",
             "brief_description": "高级 / 情报 / 法术",
-            "card_thumbnail_url": "/assets/thumbnail/card_dlc02_co_26.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/card_dlc02_co_26.webp"
         }
     ]
 }

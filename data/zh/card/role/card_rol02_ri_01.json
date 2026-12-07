@@ -38,8 +38,8 @@
         "card_info_element_tooltip": null,
         "card_package_info": "角色扩展包02",
         "card_match_info": "∞",
-        "card_image_url": "/assets/image/deck_role_intro02_01.jpg",
-        "card_thumbnail_url": "/assets/thumbnail/role_intro_sourcer.jpg",
+        "card_image_url": "/assets/image/deck_role_intro02_01.webp",
+        "card_thumbnail_url": "/assets/thumbnail/role_intro_sourcer.webp",
         "card_basic_info": "角色 / 专属",
         "card_element_marks": [],
         "card_element_mark_num": 0,
@@ -68,13 +68,13 @@
             "path": "/card/role/card_rol02_ro_01",
             "card_name": "魔咒闪回",
             "brief_description": "低级 / 情报 / 专属 · 法术",
-            "card_thumbnail_url": "/assets/thumbnail/sourcer_flashback.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/sourcer_flashback.webp"
         },
         {
             "path": "/card/role/card_rol02_ro_02",
             "card_name": "瞬灭",
             "brief_description": "高级 / 情报 / 专属 · 法术",
-            "card_thumbnail_url": "/assets/thumbnail/sourcer_distinguish.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/sourcer_distinguish.webp"
         }
     ]
 }

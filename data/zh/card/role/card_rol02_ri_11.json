@@ -38,8 +38,8 @@
         "card_info_element_tooltip": null,
         "card_package_info": "角色扩展包02",
         "card_match_info": "∞",
-        "card_image_url": "/assets/image/deck_role_intro02_11.jpg",
-        "card_thumbnail_url": "/assets/thumbnail/role_intro_fereshteh.jpg",
+        "card_image_url": "/assets/image/deck_role_intro02_11.webp",
+        "card_thumbnail_url": "/assets/thumbnail/role_intro_fereshteh.webp",
         "card_basic_info": "角色 / 专属",
         "card_element_marks": [],
         "card_element_mark_num": 0,
@@ -68,13 +68,13 @@
             "path": "/card/role/card_rol02_ro_22",
             "card_name": "以物易物",
             "brief_description": "低级 / 情报 / 专属 · 技能",
-            "card_thumbnail_url": "/assets/thumbnail/fereshteh_trade.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/fereshteh_trade.webp"
         },
         {
             "path": "/card/role/card_rol02_ro_23",
             "card_name": "异域神灯",
             "brief_description": "中级 / 情报 / 专属 · 造物",
-            "card_thumbnail_url": "/assets/thumbnail/fereshteh_magic_lamp.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/fereshteh_magic_lamp.webp"
         }
     ]
 }

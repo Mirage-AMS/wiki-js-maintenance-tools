@@ -39,8 +39,8 @@
         "card_info_solo_mulligan": null,
         "card_package_info": "角色扩展包03",
         "card_match_info": "∞",
-        "card_image_url": "/assets/image/deck_accessory_std_05.jpg",
-        "card_thumbnail_url": "/assets/thumbnail/card_rol03_ac_03.jpg",
+        "card_image_url": "/assets/image/deck_accessory_std_05.webp",
+        "card_thumbnail_url": "/assets/thumbnail/card_rol03_ac_03.webp",
         "card_basic_info": "低级 / 矿物",
         "card_element_marks": [
             "${eF01}"
@@ -69,7 +69,7 @@
             "path": "/card/role/card_rol03_ro_21",
             "card_name": "海栏皮包",
             "brief_description": "低级 / 情报 / 专属 · 造物",
-            "card_thumbnail_url": "/assets/thumbnail/card_rol03_ro_21.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/card_rol03_ro_21.webp"
         }
     ]
 }

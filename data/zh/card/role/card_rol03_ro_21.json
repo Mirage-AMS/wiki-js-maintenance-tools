@@ -55,8 +55,8 @@
         "card_info_solo_mulligan": null,
         "card_package_info": "角色扩展包03",
         "card_match_info": "∞",
-        "card_image_url": "/assets/image/deck_role_info03_21.jpg",
-        "card_thumbnail_url": "/assets/thumbnail/card_rol03_ro_21.jpg",
+        "card_image_url": "/assets/image/deck_role_info03_21.webp",
+        "card_thumbnail_url": "/assets/thumbnail/card_rol03_ro_21.webp",
         "card_basic_info": "低级 / 情报 / 专属 · 造物",
         "card_element_marks": [],
         "card_element_mark_num": 0,
@@ -87,13 +87,13 @@
             "path": "/card/role/card_rol03_ri_11",
             "card_name": "玛琳娜，蛇骨猎人",
             "brief_description": "角色 / 专属",
-            "card_thumbnail_url": "/assets/thumbnail/card_rol03_ri_11.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/card_rol03_ri_11.webp"
         },
         {
             "path": "/card/role/card_rol03_ac_03",
             "card_name": "碎石",
             "brief_description": "低级 / 矿物",
-            "card_thumbnail_url": "/assets/thumbnail/card_rol03_ac_03.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/card_rol03_ac_03.webp"
         }
     ]
 }

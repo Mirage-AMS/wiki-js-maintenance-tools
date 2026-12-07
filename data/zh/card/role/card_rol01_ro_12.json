@@ -41,8 +41,8 @@
         "card_info_solo_mulligan": null,
         "card_package_info": "角色扩展包01",
         "card_match_info": "∞",
-        "card_image_url": "/assets/image/deck_role_info01_12.jpg",
-        "card_thumbnail_url": "/assets/thumbnail/huntress_dance_of_wind.jpg",
+        "card_image_url": "/assets/image/deck_role_info01_12.webp",
+        "card_thumbnail_url": "/assets/thumbnail/huntress_dance_of_wind.webp",
         "card_basic_info": "低级 / 情报 / 专属 · 法术",
         "card_element_marks": [],
         "card_element_mark_num": 0,
@@ -73,7 +73,7 @@
             "path": "/card/role/card_rol01_ri_06",
             "card_name": "凯瑟琳，完美主义",
             "brief_description": "角色 / 专属",
-            "card_thumbnail_url": "/assets/thumbnail/role_intro_caitlin.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/role_intro_caitlin.webp"
         }
     ]
 }

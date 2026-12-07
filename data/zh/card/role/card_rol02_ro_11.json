@@ -41,8 +41,8 @@
         "card_info_solo_mulligan": null,
         "card_package_info": "角色扩展包02",
         "card_match_info": "∞",
-        "card_image_url": "/assets/image/deck_role_info02_11.jpg",
-        "card_thumbnail_url": "/assets/thumbnail/eugenie_invention.jpg",
+        "card_image_url": "/assets/image/deck_role_info02_11.webp",
+        "card_thumbnail_url": "/assets/thumbnail/eugenie_invention.webp",
         "card_basic_info": "中级 / 情报 / 专属 · 技能",
         "card_element_marks": [],
         "card_element_mark_num": 0,
@@ -73,7 +73,7 @@
             "path": "/card/role/card_rol02_ri_05",
             "card_name": "欧也妮，匠心独运",
             "brief_description": "角色 / 专属",
-            "card_thumbnail_url": "/assets/thumbnail/role_intro_eugenie.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/role_intro_eugenie.webp"
         }
     ]
 }

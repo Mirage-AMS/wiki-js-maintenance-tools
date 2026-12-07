@@ -38,8 +38,8 @@
         "card_info_element_tooltip": null,
         "card_package_info": "角色扩展包02",
         "card_match_info": "∞",
-        "card_image_url": "/assets/image/deck_role_intro02_10.jpg",
-        "card_thumbnail_url": "/assets/thumbnail/role_intro_colin.jpg",
+        "card_image_url": "/assets/image/deck_role_intro02_10.webp",
+        "card_thumbnail_url": "/assets/thumbnail/role_intro_colin.webp",
         "card_basic_info": "角色 / 专属",
         "card_element_marks": [],
         "card_element_mark_num": 0,
@@ -68,13 +68,13 @@
             "path": "/card/role/card_rol02_ro_20",
             "card_name": "碎岩击",
             "brief_description": "低级 / 情报 / 专属 · 技能",
-            "card_thumbnail_url": "/assets/thumbnail/colin_punch.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/colin_punch.webp"
         },
         {
             "path": "/card/role/card_rol02_ro_21",
             "card_name": "石锢千劫",
             "brief_description": "中级 / 情报 / 专属 · 法术",
-            "card_thumbnail_url": "/assets/thumbnail/colin_spell.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/colin_spell.webp"
         }
     ]
 }

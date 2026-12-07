@@ -44,8 +44,8 @@
         "card_info_solo_mulligan": null,
         "card_package_info": "角色扩展包03",
         "card_match_info": "∞",
-        "card_image_url": "/assets/image/deck_role_intro03_12.jpg",
-        "card_thumbnail_url": "/assets/thumbnail/card_rol03_ri_12.jpg",
+        "card_image_url": "/assets/image/deck_role_intro03_12.webp",
+        "card_thumbnail_url": "/assets/thumbnail/card_rol03_ri_12.webp",
         "card_basic_info": "角色 / 专属",
         "card_element_marks": [],
         "card_element_mark_num": 0,
@@ -74,13 +74,13 @@
             "path": "/card/role/card_rol03_ro_23",
             "card_name": "标本匣",
             "brief_description": "低级 / 情报 / 专属 · 造物",
-            "card_thumbnail_url": "/assets/thumbnail/card_rol03_ro_23.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/card_rol03_ro_23.webp"
         },
         {
             "path": "/card/role/card_rol03_ro_24",
             "card_name": "寻宝罗盘",
             "brief_description": "中级 / 情报 / 专属 · 造物",
-            "card_thumbnail_url": "/assets/thumbnail/card_rol03_ro_24.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/card_rol03_ro_24.webp"
         }
     ]
 }

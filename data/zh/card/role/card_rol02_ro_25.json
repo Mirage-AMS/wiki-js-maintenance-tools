@@ -54,8 +54,8 @@
         "card_info_solo_mulligan": null,
         "card_package_info": "角色扩展包02",
         "card_match_info": "∞",
-        "card_image_url": "/assets/image/deck_role_info02_25.jpg",
-        "card_thumbnail_url": "/assets/thumbnail/kasim_take_risk.jpg",
+        "card_image_url": "/assets/image/deck_role_info02_25.webp",
+        "card_thumbnail_url": "/assets/thumbnail/kasim_take_risk.webp",
         "card_basic_info": "中级 / 情报 / 专属 · 技能",
         "card_element_marks": [],
         "card_element_mark_num": 0,
@@ -86,7 +86,7 @@
             "path": "/card/role/card_rol02_ri_12",
             "card_name": "卡西姆，祸福一念",
             "brief_description": "角色 / 专属",
-            "card_thumbnail_url": "/assets/thumbnail/role_intro_kasim.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/role_intro_kasim.webp"
         }
     ]
 }

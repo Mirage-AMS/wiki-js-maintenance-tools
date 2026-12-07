@@ -50,8 +50,8 @@
         "card_info_solo_mulligan": null,
         "card_package_info": "角色扩展包01",
         "card_match_info": "∞",
-        "card_image_url": "/assets/image/deck_role_info01_16.jpg",
-        "card_thumbnail_url": "/assets/thumbnail/bards_wind_magic.jpg",
+        "card_image_url": "/assets/image/deck_role_info01_16.webp",
+        "card_thumbnail_url": "/assets/thumbnail/bards_wind_magic.webp",
         "card_basic_info": "中级 / 情报 / 专属 · 法术",
         "card_element_marks": [],
         "card_element_mark_num": 0,
@@ -82,7 +82,7 @@
             "path": "/card/role/card_rol01_ri_08",
             "card_name": "塔尔凡，漫游吟者",
             "brief_description": "角色 / 专属",
-            "card_thumbnail_url": "/assets/thumbnail/role_intro_tarvan.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/role_intro_tarvan.webp"
         }
     ]
 }

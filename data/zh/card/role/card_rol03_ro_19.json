@@ -39,8 +39,8 @@
         "card_info_solo_mulligan": null,
         "card_package_info": "角色扩展包03",
         "card_match_info": "∞",
-        "card_image_url": "/assets/image/deck_role_info03_19.jpg",
-        "card_thumbnail_url": "/assets/thumbnail/card_rol03_ro_19.jpg",
+        "card_image_url": "/assets/image/deck_role_info03_19.webp",
+        "card_thumbnail_url": "/assets/thumbnail/card_rol03_ro_19.webp",
         "card_basic_info": "规则 / 专属",
         "card_element_marks": [],
         "card_element_mark_num": 0,
@@ -69,19 +69,19 @@
             "path": "/card/role/card_rol03_ri_10",
             "card_name": "瓦西里莎，与兽共舞",
             "brief_description": "角色 / 专属",
-            "card_thumbnail_url": "/assets/thumbnail/card_rol03_ri_10.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/card_rol03_ri_10.webp"
         },
         {
             "path": "/card/role/card_rol03_ac_01",
             "card_name": "波罗斯",
             "brief_description": "低级 / 生物",
-            "card_thumbnail_url": "/assets/thumbnail/card_rol03_ac_01.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/card_rol03_ac_01.webp"
         },
         {
             "path": "/card/role/card_rol03_ac_02",
             "card_name": "玛格波罗斯",
             "brief_description": "中级 / 生物",
-            "card_thumbnail_url": "/assets/thumbnail/card_rol03_ac_02.jpg"
+            "card_thumbnail_url": "/assets/thumbnail/card_rol03_ac_02.webp"
         }
     ]
 }

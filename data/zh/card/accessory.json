@@ -17,7 +17,7 @@
                     "植物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/rotten_grass.jpg"
+                "image": "/assets/thumbnail/rotten_grass.webp"
             },
             {
                 "id": 2,
@@ -29,7 +29,7 @@
                     "矿物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/gold.jpg"
+                "image": "/assets/thumbnail/gold.webp"
             },
             {
                 "id": 3,
@@ -41,7 +41,7 @@
                     "造物"
                 ],
                 "attribute": [],
-                "image": "/assets/thumbnail/card_dlc02_ac_01.jpg"
+                "image": "/assets/thumbnail/card_dlc02_ac_01.webp"
             }
         ]
     }
