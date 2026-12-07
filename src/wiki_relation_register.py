@@ -108,8 +108,14 @@ class RelationConnector():
                 "brief_description": to_node_data["card"]["card_basic_info"],
                 "card_thumbnail_url": to_node_data["card"]["card_thumbnail_url"],
             }
-            if new_card_relation not in related_cards:
+            existing_relation = next(
+                (card for card in related_cards if card.get("path") == new_card_relation["path"]),
+                None,
+            )
+            if existing_relation is None:
                 related_cards.append(new_card_relation)
+            else:
+                existing_relation.update(new_card_relation)
             # 完成处理
             from_node_data["related_cards"] = related_cards
         else:
