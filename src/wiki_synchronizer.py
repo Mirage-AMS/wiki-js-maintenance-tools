@@ -148,9 +148,9 @@ class WikiSynchronizer:
         # 处理卡牌图片并更新
         card_json_file_prefix = card_json_file.split(".")[0]
         card_main_picture = card_design_info.get("card_picture_path", "image_in_progress_1.jpg")
-        card_main_picture = card_main_picture.split("/")[-1].replace(".png", ".jpg")
+        card_main_picture = card_main_picture.split("/")[-1].replace(".png", ".webp")
         card_index = str(idx+1).zfill(2)
-        card_image_url = f"/assets/image/{card_json_file_prefix}_{str(card_index)}.jpg"
+        card_image_url = f"/assets/image/{card_json_file_prefix}_{str(card_index)}.webp"
         card_thumbnail_url = f"/assets/thumbnail/{card_main_picture}"
 
         # ---------------------------------------------------------------------------
