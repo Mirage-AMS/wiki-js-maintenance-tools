@@ -105,10 +105,10 @@ class WikiPTLRenderer(WikiRenderer):
             "": ("/rule/rule_advanced/rule_classified_mechanisms", "#h-32-超限", "超限")
         },
         "设置": {
-            "": ("/rule/rule_advanced/rule_classified_mechanisms", "#h-31-设置", "设置"),
+            "": ("/rule/rule_advanced/rule_classified_mechanisms", "#h-41-设置", "设置"),
         },
         "投影": {
-            "": ("/rule/rule_advanced/rule_classified_mechanisms", "#h-32-投影", "投影")
+            "": ("/rule/rule_advanced/rule_classified_mechanisms", "#h-42-投影", "投影")
         },
         "永久": {
             "永久+": None,

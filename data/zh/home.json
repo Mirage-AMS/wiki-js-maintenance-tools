@@ -18,7 +18,7 @@
                 "path": "/card",
                 "description": "卡牌查询",
                 "color": "#3498db",
-                "itemCount": 366
+                "itemCount": 412
             },
             {
                 "title": "关于",
@@ -49,6 +49,19 @@
             }
         ],
         "recentUpdates": [
+            {
+                "date": "2026-12-06",
+                "title": "第4年持续更新",
+                "description": "1. 卡牌扩展包03及平衡调整<br>2. 世界扩展包01及平衡调整",
+                "category": "更新计划"
+            },
+            {
+                "date": "2026-12-06",
+                "title": "卡牌扩展包03 上线",
+                "description": "一个全新的扩展包上线，包含全新的45张卡牌和2个新机制！",
+                "category": "卡牌更新",
+                "link": "/rule/rule_overview/#h-76-卡牌扩展包-03"
+            },
             {
                 "date": "2026-11-09",
                 "title": "26-11-09：常规平衡性更新",
