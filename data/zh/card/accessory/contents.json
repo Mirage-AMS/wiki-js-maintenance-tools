@@ -12,6 +12,10 @@
         "card_dlc02_ac_01": {
             "template": "card_intelligence_template.html",
             "data": "card_dlc02_ac_01.json"
+        },
+        "card_dlc03_ac_01": {
+            "template": "card_intelligence_template.html",
+            "data": "card_dlc03_ac_01.json"
         }
     }
 }

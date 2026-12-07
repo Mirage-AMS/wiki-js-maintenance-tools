@@ -42,6 +42,18 @@
                 ],
                 "attribute": [],
                 "image": "/assets/thumbnail/card_dlc02_ac_01.webp"
+            },
+            {
+                "id": 4,
+                "url": "/card/accessory/card_dlc03_ac_01",
+                "match": "E",
+                "name": "蜃景",
+                "level": "低级",
+                "type": [
+                    "事件"
+                ],
+                "attribute": [],
+                "image": "/assets/thumbnail/card_dlc03_ac_01.webp"
             }
         ]
     }

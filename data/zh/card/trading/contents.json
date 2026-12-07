@@ -240,6 +240,66 @@
         "card_dlc02_ma_15": {
             "template": "card_intelligence_template.html",
             "data": "card_dlc02_ma_15.json"
+        },
+        "card_dlc03_ma_01": {
+            "template": "card_intelligence_template.html",
+            "data": "card_dlc03_ma_01.json"
+        },
+        "card_dlc03_ma_02": {
+            "template": "card_intelligence_template.html",
+            "data": "card_dlc03_ma_02.json"
+        },
+        "card_dlc03_ma_03": {
+            "template": "card_intelligence_template.html",
+            "data": "card_dlc03_ma_03.json"
+        },
+        "card_dlc03_ma_04": {
+            "template": "card_intelligence_template.html",
+            "data": "card_dlc03_ma_04.json"
+        },
+        "card_dlc03_ma_05": {
+            "template": "card_intelligence_template.html",
+            "data": "card_dlc03_ma_05.json"
+        },
+        "card_dlc03_ma_06": {
+            "template": "card_intelligence_template.html",
+            "data": "card_dlc03_ma_06.json"
+        },
+        "card_dlc03_ma_07": {
+            "template": "card_intelligence_template.html",
+            "data": "card_dlc03_ma_07.json"
+        },
+        "card_dlc03_ma_08": {
+            "template": "card_intelligence_template.html",
+            "data": "card_dlc03_ma_08.json"
+        },
+        "card_dlc03_ma_09": {
+            "template": "card_intelligence_template.html",
+            "data": "card_dlc03_ma_09.json"
+        },
+        "card_dlc03_ma_10": {
+            "template": "card_intelligence_template.html",
+            "data": "card_dlc03_ma_10.json"
+        },
+        "card_dlc03_ma_11": {
+            "template": "card_intelligence_template.html",
+            "data": "card_dlc03_ma_11.json"
+        },
+        "card_dlc03_ma_12": {
+            "template": "card_intelligence_template.html",
+            "data": "card_dlc03_ma_12.json"
+        },
+        "card_dlc03_ma_13": {
+            "template": "card_intelligence_template.html",
+            "data": "card_dlc03_ma_13.json"
+        },
+        "card_dlc03_ma_14": {
+            "template": "card_intelligence_template.html",
+            "data": "card_dlc03_ma_14.json"
+        },
+        "card_dlc03_ma_15": {
+            "template": "card_intelligence_template.html",
+            "data": "card_dlc03_ma_15.json"
         }
     }
 }

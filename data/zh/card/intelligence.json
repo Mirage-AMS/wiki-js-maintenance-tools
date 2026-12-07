@@ -1662,6 +1662,420 @@
                 ],
                 "attribute": [],
                 "image": "/assets/thumbnail/card_dlc02_co_30.webp"
+            },
+            {
+                "id": 121,
+                "url": "/card/intelligence/card_dlc03_co_01",
+                "match": "E",
+                "name": "按兵不动",
+                "level": "低级",
+                "type": [
+                    "情报"
+                ],
+                "attribute": [
+                    "技能"
+                ],
+                "image": "/assets/thumbnail/card_dlc03_co_01.webp"
+            },
+            {
+                "id": 122,
+                "url": "/card/intelligence/card_dlc03_co_02",
+                "match": "E",
+                "name": "寻踪不辍",
+                "level": "低级",
+                "type": [
+                    "情报"
+                ],
+                "attribute": [
+                    "技能"
+                ],
+                "image": "/assets/thumbnail/card_dlc03_co_02.webp"
+            },
+            {
+                "id": 123,
+                "url": "/card/intelligence/card_dlc03_co_03",
+                "match": "E",
+                "name": "百折不挠",
+                "level": "低级",
+                "type": [
+                    "情报"
+                ],
+                "attribute": [
+                    "技能"
+                ],
+                "image": "/assets/thumbnail/card_dlc03_co_03.webp"
+            },
+            {
+                "id": 124,
+                "url": "/card/intelligence/card_dlc03_co_04",
+                "match": "E",
+                "name": "生生不息",
+                "level": "低级",
+                "type": [
+                    "情报"
+                ],
+                "attribute": [
+                    "技能"
+                ],
+                "image": "/assets/thumbnail/card_dlc03_co_04.webp"
+            },
+            {
+                "id": 125,
+                "url": "/card/intelligence/card_dlc03_co_05",
+                "match": "E",
+                "name": "风物互考",
+                "level": "中级",
+                "type": [
+                    "情报"
+                ],
+                "attribute": [
+                    "技能"
+                ],
+                "image": "/assets/thumbnail/card_dlc03_co_05.webp"
+            },
+            {
+                "id": 126,
+                "url": "/card/intelligence/card_dlc03_co_06",
+                "match": "E",
+                "name": "无主清算",
+                "level": "中级",
+                "type": [
+                    "情报"
+                ],
+                "attribute": [
+                    "技能"
+                ],
+                "image": "/assets/thumbnail/card_dlc03_co_06.webp"
+            },
+            {
+                "id": 127,
+                "url": "/card/intelligence/card_dlc03_co_07",
+                "match": "E",
+                "name": "力挽狂澜",
+                "level": "中级",
+                "type": [
+                    "情报"
+                ],
+                "attribute": [
+                    "技能"
+                ],
+                "image": "/assets/thumbnail/card_dlc03_co_07.webp"
+            },
+            {
+                "id": 128,
+                "url": "/card/intelligence/card_dlc03_co_08",
+                "match": "E",
+                "name": "天选之人",
+                "level": "高级",
+                "type": [
+                    "情报"
+                ],
+                "attribute": [
+                    "技能"
+                ],
+                "image": "/assets/thumbnail/card_dlc03_co_08.webp"
+            },
+            {
+                "id": 129,
+                "url": "/card/intelligence/card_dlc03_co_09",
+                "match": "E",
+                "name": "历战之躯",
+                "level": "高级",
+                "type": [
+                    "情报"
+                ],
+                "attribute": [
+                    "技能"
+                ],
+                "image": "/assets/thumbnail/card_dlc03_co_09.webp"
+            },
+            {
+                "id": 130,
+                "url": "/card/intelligence/card_dlc03_co_10",
+                "match": "E",
+                "name": "登船斧",
+                "level": "低级",
+                "type": [
+                    "情报"
+                ],
+                "attribute": [
+                    "造物"
+                ],
+                "image": "/assets/thumbnail/card_dlc03_co_10.webp"
+            },
+            {
+                "id": 131,
+                "url": "/card/intelligence/card_dlc03_co_11",
+                "match": "E",
+                "name": "聚光镜",
+                "level": "低级",
+                "type": [
+                    "情报"
+                ],
+                "attribute": [
+                    "造物"
+                ],
+                "image": "/assets/thumbnail/card_dlc03_co_11.webp"
+            },
+            {
+                "id": 132,
+                "url": "/card/intelligence/card_dlc03_co_12",
+                "match": "E",
+                "name": "黑火药",
+                "level": "低级",
+                "type": [
+                    "情报"
+                ],
+                "attribute": [
+                    "造物"
+                ],
+                "image": "/assets/thumbnail/card_dlc03_co_12.webp"
+            },
+            {
+                "id": 133,
+                "url": "/card/intelligence/card_dlc03_co_13",
+                "match": "E",
+                "name": "低语法杖",
+                "level": "低级",
+                "type": [
+                    "情报"
+                ],
+                "attribute": [
+                    "造物"
+                ],
+                "image": "/assets/thumbnail/card_dlc03_co_13.webp"
+            },
+            {
+                "id": 134,
+                "url": "/card/intelligence/card_dlc03_co_14",
+                "match": "E",
+                "name": "折光棱镜",
+                "level": "中级",
+                "type": [
+                    "情报"
+                ],
+                "attribute": [
+                    "造物"
+                ],
+                "image": "/assets/thumbnail/card_dlc03_co_14.webp"
+            },
+            {
+                "id": 135,
+                "url": "/card/intelligence/card_dlc03_co_15",
+                "match": "E",
+                "name": "万灵魔药",
+                "level": "中级",
+                "type": [
+                    "情报"
+                ],
+                "attribute": [
+                    "造物"
+                ],
+                "image": "/assets/thumbnail/card_dlc03_co_15.webp"
+            },
+            {
+                "id": 136,
+                "url": "/card/intelligence/card_dlc03_co_16",
+                "match": "E",
+                "name": "獠牙号角",
+                "level": "中级",
+                "type": [
+                    "情报"
+                ],
+                "attribute": [
+                    "造物"
+                ],
+                "image": "/assets/thumbnail/card_dlc03_co_16.webp"
+            },
+            {
+                "id": 137,
+                "url": "/card/intelligence/card_dlc03_co_17",
+                "match": "E",
+                "name": "千面视界",
+                "level": "高级",
+                "type": [
+                    "情报"
+                ],
+                "attribute": [
+                    "造物"
+                ],
+                "image": "/assets/thumbnail/card_dlc03_co_17.webp"
+            },
+            {
+                "id": 138,
+                "url": "/card/intelligence/card_dlc03_co_18",
+                "match": "E",
+                "name": "异邦奇鉴",
+                "level": "高级",
+                "type": [
+                    "情报"
+                ],
+                "attribute": [
+                    "造物"
+                ],
+                "image": "/assets/thumbnail/card_dlc03_co_18.webp"
+            },
+            {
+                "id": 139,
+                "url": "/card/intelligence/card_dlc03_co_19",
+                "match": "E",
+                "name": "枯而复荣",
+                "level": "低级",
+                "type": [
+                    "情报"
+                ],
+                "attribute": [
+                    "法术"
+                ],
+                "image": "/assets/thumbnail/card_dlc03_co_19.webp"
+            },
+            {
+                "id": 140,
+                "url": "/card/intelligence/card_dlc03_co_20",
+                "match": "E",
+                "name": "浊而复清",
+                "level": "低级",
+                "type": [
+                    "情报"
+                ],
+                "attribute": [
+                    "法术"
+                ],
+                "image": "/assets/thumbnail/card_dlc03_co_20.webp"
+            },
+            {
+                "id": 141,
+                "url": "/card/intelligence/card_dlc03_co_21",
+                "match": "E",
+                "name": "幽而复明",
+                "level": "低级",
+                "type": [
+                    "情报"
+                ],
+                "attribute": [
+                    "法术"
+                ],
+                "image": "/assets/thumbnail/card_dlc03_co_21.webp"
+            },
+            {
+                "id": 142,
+                "url": "/card/intelligence/card_dlc03_co_22",
+                "match": "E",
+                "name": "徐而复疾",
+                "level": "低级",
+                "type": [
+                    "情报"
+                ],
+                "attribute": [
+                    "法术"
+                ],
+                "image": "/assets/thumbnail/card_dlc03_co_22.webp"
+            },
+            {
+                "id": 143,
+                "url": "/card/intelligence/card_dlc03_co_23",
+                "match": "E",
+                "name": "岩土代行",
+                "level": "中级",
+                "type": [
+                    "情报"
+                ],
+                "attribute": [
+                    "法术"
+                ],
+                "image": "/assets/thumbnail/card_dlc03_co_23.webp"
+            },
+            {
+                "id": 144,
+                "url": "/card/intelligence/card_dlc03_co_24",
+                "match": "E",
+                "name": "狂涛暗涌",
+                "level": "中级",
+                "type": [
+                    "情报"
+                ],
+                "attribute": [
+                    "法术"
+                ],
+                "image": "/assets/thumbnail/card_dlc03_co_24.webp"
+            },
+            {
+                "id": 145,
+                "url": "/card/intelligence/card_dlc03_co_25",
+                "match": "E",
+                "name": "炽焰天劫",
+                "level": "中级",
+                "type": [
+                    "情报"
+                ],
+                "attribute": [
+                    "法术"
+                ],
+                "image": "/assets/thumbnail/card_dlc03_co_25.webp"
+            },
+            {
+                "id": 146,
+                "url": "/card/intelligence/card_dlc03_co_26",
+                "match": "E",
+                "name": "海市蜃楼",
+                "level": "高级",
+                "type": [
+                    "情报"
+                ],
+                "attribute": [
+                    "法术"
+                ],
+                "image": "/assets/thumbnail/card_dlc03_co_26.webp"
+            },
+            {
+                "id": 147,
+                "url": "/card/intelligence/card_dlc03_co_27",
+                "match": "E",
+                "name": "追风逐电",
+                "level": "高级",
+                "type": [
+                    "情报"
+                ],
+                "attribute": [
+                    "法术"
+                ],
+                "image": "/assets/thumbnail/card_dlc03_co_27.webp"
+            },
+            {
+                "id": 148,
+                "url": "/card/intelligence/card_dlc03_co_28",
+                "match": "E",
+                "name": "雾海钩沉",
+                "level": "低级",
+                "type": [
+                    "事件"
+                ],
+                "attribute": [],
+                "image": "/assets/thumbnail/card_dlc03_co_28.webp"
+            },
+            {
+                "id": 149,
+                "url": "/card/intelligence/card_dlc03_co_29",
+                "match": "E",
+                "name": "往日之影",
+                "level": "低级",
+                "type": [
+                    "事件"
+                ],
+                "attribute": [],
+                "image": "/assets/thumbnail/card_dlc03_co_29.webp"
+            },
+            {
+                "id": 150,
+                "url": "/card/intelligence/card_dlc03_co_30",
+                "match": "E",
+                "name": "暗影无匿",
+                "level": "低级",
+                "type": [
+                    "事件"
+                ],
+                "attribute": [],
+                "image": "/assets/thumbnail/card_dlc03_co_30.webp"
             }
         ]
     }

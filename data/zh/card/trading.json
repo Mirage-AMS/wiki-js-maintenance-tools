@@ -752,6 +752,194 @@
                 ],
                 "attribute": [],
                 "image": "/assets/thumbnail/card_dlc02_ma_15.webp"
+            },
+            {
+                "id": 61,
+                "url": "/card/trading/card_dlc03_ma_01",
+                "match": "E",
+                "name": "可可",
+                "level": "低级",
+                "type": [
+                    "植物"
+                ],
+                "attribute": [],
+                "image": "/assets/thumbnail/card_dlc03_ma_01.webp"
+            },
+            {
+                "id": 62,
+                "url": "/card/trading/card_dlc03_ma_02",
+                "match": "E",
+                "name": "血树",
+                "level": "中级",
+                "type": [
+                    "植物"
+                ],
+                "attribute": [],
+                "image": "/assets/thumbnail/card_dlc03_ma_02.webp"
+            },
+            {
+                "id": 63,
+                "url": "/card/trading/card_dlc03_ma_03",
+                "match": "E",
+                "name": "玉果",
+                "level": "中级",
+                "type": [
+                    "植物"
+                ],
+                "attribute": [],
+                "image": "/assets/thumbnail/card_dlc03_ma_03.webp"
+            },
+            {
+                "id": 64,
+                "url": "/card/trading/card_dlc03_ma_04",
+                "match": "E",
+                "name": "孔雀石",
+                "level": "低级",
+                "type": [
+                    "矿物"
+                ],
+                "attribute": [],
+                "image": "/assets/thumbnail/card_dlc03_ma_04.webp"
+            },
+            {
+                "id": 65,
+                "url": "/card/trading/card_dlc03_ma_05",
+                "match": "E",
+                "name": "萤石",
+                "level": "低级",
+                "type": [
+                    "矿物"
+                ],
+                "attribute": [],
+                "image": "/assets/thumbnail/card_dlc03_ma_05.webp"
+            },
+            {
+                "id": 66,
+                "url": "/card/trading/card_dlc03_ma_06",
+                "match": "E",
+                "name": "红锑石",
+                "level": "低级",
+                "type": [
+                    "矿物"
+                ],
+                "attribute": [],
+                "image": "/assets/thumbnail/card_dlc03_ma_06.webp"
+            },
+            {
+                "id": 67,
+                "url": "/card/trading/card_dlc03_ma_07",
+                "match": "E",
+                "name": "磁石",
+                "level": "中级",
+                "type": [
+                    "矿物"
+                ],
+                "attribute": [],
+                "image": "/assets/thumbnail/card_dlc03_ma_07.webp"
+            },
+            {
+                "id": 68,
+                "url": "/card/trading/card_dlc03_ma_08",
+                "match": "E",
+                "name": "冰洲石",
+                "level": "中级",
+                "type": [
+                    "矿物"
+                ],
+                "attribute": [],
+                "image": "/assets/thumbnail/card_dlc03_ma_08.webp"
+            },
+            {
+                "id": 69,
+                "url": "/card/trading/card_dlc03_ma_09",
+                "match": "E",
+                "name": "海象",
+                "level": "中级",
+                "type": [
+                    "生物"
+                ],
+                "attribute": [],
+                "image": "/assets/thumbnail/card_dlc03_ma_09.webp"
+            },
+            {
+                "id": 70,
+                "url": "/card/trading/card_dlc03_ma_10",
+                "match": "E",
+                "name": "蓝莲苦蜜",
+                "level": "低级",
+                "type": [
+                    "造物"
+                ],
+                "attribute": [],
+                "image": "/assets/thumbnail/card_dlc03_ma_10.webp"
+            },
+            {
+                "id": 71,
+                "url": "/card/trading/card_dlc03_ma_11",
+                "match": "E",
+                "name": "供货名单",
+                "level": "低级",
+                "type": [
+                    "造物"
+                ],
+                "attribute": [],
+                "image": "/assets/thumbnail/card_dlc03_ma_11.webp"
+            },
+            {
+                "id": 72,
+                "url": "/card/trading/card_dlc03_ma_12",
+                "match": "E",
+                "name": "丰壤灵药",
+                "level": "低级",
+                "type": [
+                    "情报"
+                ],
+                "attribute": [
+                    "造物"
+                ],
+                "image": "/assets/thumbnail/card_dlc03_ma_12.webp"
+            },
+            {
+                "id": 73,
+                "url": "/card/trading/card_dlc03_ma_13",
+                "match": "E",
+                "name": "深岩驮兽",
+                "level": "低级",
+                "type": [
+                    "情报"
+                ],
+                "attribute": [
+                    "造物"
+                ],
+                "image": "/assets/thumbnail/card_dlc03_ma_13.webp"
+            },
+            {
+                "id": 74,
+                "url": "/card/trading/card_dlc03_ma_14",
+                "match": "E",
+                "name": "灵魂注能",
+                "level": "中级",
+                "type": [
+                    "情报"
+                ],
+                "attribute": [
+                    "法术"
+                ],
+                "image": "/assets/thumbnail/card_dlc03_ma_14.webp"
+            },
+            {
+                "id": 75,
+                "url": "/card/trading/card_dlc03_ma_15",
+                "match": "E",
+                "name": "律动核心",
+                "level": "高级",
+                "type": [
+                    "情报"
+                ],
+                "attribute": [
+                    "造物"
+                ],
+                "image": "/assets/thumbnail/card_dlc03_ma_15.webp"
             }
         ]
     }
