@@ -57,6 +57,7 @@ def parse_package_info(path: str) -> str:
         "std": "基础包",
         "dlc01": "卡牌扩展包01",
         "dlc02": "卡牌扩展包02",
+        "dlc03": "卡牌扩展包03",
         "rol01": "角色扩展包01",
         "rol02": "角色扩展包02",
         "rol03": "角色扩展包03",
@@ -90,6 +91,10 @@ def parse_match_info(path: str) -> str:
         "dlc02_ac": "D",
         "dlc02_co": "D",
         "dlc02_ma": "D",
+        # D
+        "dlc03_ac": "E",
+        "dlc03_co": "E",
+        "dlc03_ma": "E",
     }
     env = "∞"
     for k, v in reflect_dict.items():

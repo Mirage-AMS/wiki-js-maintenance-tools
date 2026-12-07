@@ -8,6 +8,14 @@
             "type": "card",
             "dir": "/card/accessory"
         },
+        "card_dlc02_ac_01.json": {
+            "type": "card",
+            "dir": "/card/accessory"
+        },
+        "card_dlc03_ac_01.json": {
+            "type": "card",
+            "dir": "/card/accessory"
+        },
         "card_rol01_ac_01.json": {
             "type": "card",
             "dir": "/card/role"
@@ -57,6 +65,18 @@
             "dir": "/card/intelligence"
         },
         "card_dlc02_co_06.json": {
+            "type": "card",
+            "dir": "/card/intelligence"
+        },
+        "card_dlc02_co_26.json": {
+            "type": "card",
+            "dir": "/card/intelligence"
+        },
+        "card_dlc03_co_26.json": {
+            "type": "card",
+            "dir": "/card/intelligence"
+        },
+        "card_dlc03_co_28.json": {
             "type": "card",
             "dir": "/card/intelligence"
         },
@@ -525,6 +545,21 @@
         },
         {
             "from": "card_dlc02_co_06.json",
+            "to": "card_std_ac_01.json",
+            "type": "unidirectional"
+        },
+        {
+            "from": "card_dlc02_co_26.json",
+            "to": "card_dlc02_ac_01.json",
+            "type": "bidirectional"
+        },
+        {
+            "from": "card_dlc03_co_26.json",
+            "to": "card_dlc03_ac_01.json",
+            "type": "bidirectional"
+        },
+        {
+            "from": "card_dlc03_co_28.json",
             "to": "card_std_ac_01.json",
             "type": "unidirectional"
         },
