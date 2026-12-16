@@ -11,7 +11,12 @@
         "unlock-rate": null,
         "keep-rate": null
     },
-    "faq": [],
+    "faq": [
+        {
+            "question": "【万灵魔药】发动时，能否选择${eC01}、${eB01}、${eL01}等特殊元素？",
+            "answer": "可以。这些元素在获得后，也可以正常使用。"
+        }
+    ],
     "revise": [],
     "card": {
         "card_id": null,

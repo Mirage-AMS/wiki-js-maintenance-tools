@@ -12,7 +12,12 @@
         "keep-rate": null
     },
     "faq": [],
-    "revise": [],
+    "revise": [
+        {
+            "date": "2026-12-15",
+            "content": "【狂涛暗涌】加强，现在基础累积进度从2增加到3，效果类型从快速改为启动。"
+        }
+    ],
     "card": {
         "card_id": null,
         "card_num": 1,
@@ -30,7 +35,7 @@
         "card_element_num_water": null,
         "card_element_num_fire": null,
         "card_element_num_air": null,
-        "card_info_effect": "<b00>解锁：${eW01}${eW01}${eR02}\n<b00>快速（投影） / ${eW01} / 暗涌\n<n02>${tR01}，你的回合中：为1个矿物·植物累积2点采集进度，晋升区每有1张设置的卡牌，累积的采集进度额外+1；若投影，你需要额外消耗${eR01}",
+        "card_info_effect": "<b00>解锁：${eW01}${eW01}${eR02}\n<b00>启动（投影） / ${eW01} / 暗涌\n<n02>${tR01}，你的回合中：为1个矿物·植物累积3点采集进度，晋升区每有1张设置的卡牌，累积的采集进度额外+1；若投影，你需要额外消耗${eR01}",
         "card_info_description": null,
         "card_picture_path": "tmp/card_dlc03_co_24.png",
         "card_inner_base_path": null,
@@ -59,10 +64,10 @@
         "effects": [
             {
                 "name": "暗涌",
-                "type": "快速",
+                "type": "启动",
                 "location": "投影",
                 "consumption": "${eW01}",
-                "text": "${tR01}，你的回合中：为1个矿物·植物累积2点采集进度，晋升区每有1张设置的卡牌，累积的采集进度额外+1；若投影，你需要额外消耗${eR01}"
+                "text": "${tR01}，你的回合中：为1个矿物·植物累积3点采集进度，晋升区每有1张设置的卡牌，累积的采集进度额外+1；若投影，你需要额外消耗${eR01}"
             }
         ]
     }

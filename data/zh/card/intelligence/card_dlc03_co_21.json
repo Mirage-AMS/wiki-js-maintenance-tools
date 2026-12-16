@@ -12,7 +12,12 @@
         "keep-rate": null
     },
     "faq": [],
-    "revise": [],
+    "revise": [
+        {
+            "date": "2026-12-15",
+            "content": "【幽而复明】削弱，选项2改为只能获得1张设置的卡牌。"
+        }
+    ],
     "card": {
         "card_id": null,
         "card_num": 1,
@@ -30,7 +35,7 @@
         "card_element_num_water": null,
         "card_element_num_fire": null,
         "card_element_num_air": null,
-        "card_info_effect": "<b00>解锁：${eF01}${eR01}\n<b00>启动（投影） / ${eF01} / 复明\n<n02>${tR01}，${tPrp}：选以下1个效果启用，\n<n02>· 将你持有的1张情报卡牌设置到晋升区，抽1张卡牌\n<n02>· 获得晋升区最多2张设置的卡牌",
+        "card_info_effect": "<b00>解锁：${eF01}${eR01}\n<b00>启动（投影） / ${eF01} / 复明\n<n02>${tR01}，${tPrp}：选以下1个效果启用，\n<n02>· 将你持有的1张情报卡牌设置到晋升区，抽1张卡牌\n<n02>· 获得晋升区1张设置的卡牌",
         "card_info_description": null,
         "card_picture_path": "tmp/card_dlc03_co_21.png",
         "card_inner_base_path": null,
@@ -62,7 +67,7 @@
                 "type": "启动",
                 "location": "投影",
                 "consumption": "${eF01}",
-                "text": "${tR01}，${tPrp}：选以下1个效果启用，<br>· 将你持有的1张情报卡牌设置到晋升区，抽1张卡牌<br>· 获得晋升区最多2张设置的卡牌"
+                "text": "${tR01}，${tPrp}：选以下1个效果启用，<br>· 将你持有的1张情报卡牌设置到晋升区，抽1张卡牌<br>· 获得晋升区1张设置的卡牌"
             }
         ]
     }

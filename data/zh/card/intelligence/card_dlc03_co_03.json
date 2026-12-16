@@ -12,7 +12,12 @@
         "keep-rate": null
     },
     "faq": [],
-    "revise": [],
+    "revise": [
+        {
+            "date": "2026-12-15",
+            "content": "【百折不挠】调整，现在是快速效果，投影不再消耗金币且只在本回合增加生命上限。"
+        }
+    ],
     "card": {
         "card_id": null,
         "card_num": 1,
@@ -30,7 +35,7 @@
         "card_element_num_water": null,
         "card_element_num_fire": null,
         "card_element_num_air": null,
-        "card_info_effect": "<b00>解锁：${aP03}\n<b00>启动（投影） / 不挠\n<n02>1局1次：你的生命上限永久+1；若投影，你需要额外消耗${aP02}",
+        "card_info_effect": "<b00>解锁：${aP03}\n<b00>快速（投影） / 不挠\n<n02>1局1次，你的回合中：你的生命上限永久+1；若投影，改为本回合你的生命上限+1",
         "card_info_description": null,
         "card_picture_path": "tmp/card_dlc03_co_03.png",
         "card_inner_base_path": null,
@@ -59,10 +64,10 @@
         "effects": [
             {
                 "name": "不挠",
-                "type": "启动",
+                "type": "快速",
                 "location": "投影",
                 "consumption": null,
-                "text": "1局1次：你的生命上限永久+1；若投影，你需要额外消耗${aP02}"
+                "text": "1局1次，你的回合中：你的生命上限永久+1；若投影，改为本回合你的生命上限+1"
             }
         ]
     }

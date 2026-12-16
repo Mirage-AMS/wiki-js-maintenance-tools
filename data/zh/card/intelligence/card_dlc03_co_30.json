@@ -10,8 +10,22 @@
         "unlock-rate": null,
         "keep-rate": null
     },
-    "faq": [],
-    "revise": [],
+    "faq": [
+        {
+            "question": "发动【暗影无匿】时，若存在1位或多位玩家晋升区没有设置的卡牌，如何处理？",
+            "answer": "没有设置卡牌则不需要弃置。其他效果正常处理。"
+        },
+        {
+            "question": "【暗影无匿】的效果启用中，其他玩家发动【按兵不动】等卡牌的效果设置卡牌，要如何处理？",
+            "answer": "那名玩家需要额外消耗金币或元素才能正常处理效果，否则视为处理失败。"
+        }
+    ],
+    "revise": [
+        {
+            "date": "2026-12-15",
+            "content": "【暗影无匿】加强，现在不仅设置需要额外消耗金币或元素，投影也需要额外消耗。"
+        }
+    ],
     "card": {
         "card_id": null,
         "card_num": 1,
@@ -29,7 +43,7 @@
         "card_element_num_water": null,
         "card_element_num_fire": null,
         "card_element_num_air": null,
-        "card_info_effect": "<n02> \n<n02>其他玩家各弃置晋升区1张设置的情报卡牌；直到本轮结束前，其他玩家设置卡牌到晋升区需要额外消耗${aP01}或${eR02}",
+        "card_info_effect": "<n02> \n<n02>其他玩家各弃置晋升区1张设置的情报卡牌；直到本轮结束前，其他玩家将卡牌设置·投影需要额外消耗${aP01}或${eR02}",
         "card_info_description": null,
         "card_picture_path": "tmp/card_dlc03_co_30.png",
         "card_inner_base_path": null,
@@ -58,7 +72,7 @@
                 "type": "启动",
                 "location": null,
                 "consumption": null,
-                "text": "其他玩家各弃置晋升区1张设置的情报卡牌；直到本轮结束前，其他玩家设置卡牌到晋升区需要额外消耗${aP01}或${eR02}"
+                "text": "其他玩家各弃置晋升区1张设置的情报卡牌；直到本轮结束前，其他玩家将卡牌设置·投影需要额外消耗${aP01}或${eR02}"
             }
         ]
     }

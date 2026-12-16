@@ -11,7 +11,12 @@
         "keep-rate": null
     },
     "faq": [],
-    "revise": [],
+    "revise": [
+        {
+            "date": "2026-12-15",
+            "content": "【雾海钩沉】削弱，投掷到0~1时改为抽1张卡牌；投掷到2~5时获得2个【烂草】，其余不变。"
+        }
+    ],
     "card": {
         "card_id": null,
         "card_num": 1,
@@ -29,7 +34,7 @@
         "card_element_num_water": null,
         "card_element_num_fire": null,
         "card_element_num_air": null,
-        "card_info_effect": "<n02> \n<n02>投掷3个骰子，根据其点数将对应效果启用：\n<n02>· 0-2：获得2个【烂草】\n<n02>· 3-5：获得3个【烂草】\n<n02>· 6+：获得交易区·探索区1张低级基础资源卡牌",
+        "card_info_effect": "<n02> \n<n02>投掷3个骰子，根据其点数将对应效果启用：\n<n02>· 0~1：抽1张卡牌\n<n02>· 2~5：获得2个【烂草】\n<n02>· 6+：获得交易区·探索区1张低级基础资源卡牌",
         "card_info_description": null,
         "card_picture_path": "tmp/card_dlc03_co_28.png",
         "card_inner_base_path": null,
@@ -58,7 +63,7 @@
                 "type": "启动",
                 "location": null,
                 "consumption": null,
-                "text": "投掷3个骰子，根据其点数将对应效果启用：<br>· 0-2：获得2个【烂草】<br>· 3-5：获得3个【烂草】<br>· 6+：获得交易区·探索区1张低级基础资源卡牌"
+                "text": "投掷3个骰子，根据其点数将对应效果启用：<br>· 0~1：抽1张卡牌<br>· 2~5：获得2个【烂草】<br>· 6+：获得交易区·探索区1张低级基础资源卡牌"
             }
         ]
     },

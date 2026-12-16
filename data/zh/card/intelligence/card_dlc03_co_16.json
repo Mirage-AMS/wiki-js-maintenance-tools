@@ -12,7 +12,12 @@
         "keep-rate": null
     },
     "faq": [],
-    "revise": [],
+    "revise": [
+        {
+            "date": "2026-12-15",
+            "content": "【獠牙号角】加强，[警戒]现在先抽牌再选择是否设置，而不是先设置再抽牌。"
+        }
+    ],
     "card": {
         "card_id": null,
         "card_num": 1,
@@ -30,7 +35,7 @@
         "card_element_num_water": null,
         "card_element_num_fire": null,
         "card_element_num_air": null,
-        "card_info_effect": "<b00>解锁：中级以上含${eF01}生物\n<b00>永久 / 号令\n<n02>${tDrw} 可以执行的次数+1\n<n32> \n<b00>启动（投影） / 警戒\n<n02>${tR01}，${tPrp}：将你持有的1张情报卡牌设置到晋升区，抽1张卡牌",
+        "card_info_effect": "<b00>解锁：中级以上含${eF01}生物\n<b00>永久 / 号令\n<n02>${tDrw} 可以执行的次数+1\n<n32> \n<b00>启动（投影） / 警戒\n<n02>${tR01}，${tPrp}：抽1张卡牌，你可以将你持有的1张情报卡牌设置到晋升区",
         "card_info_description": null,
         "card_picture_path": "tmp/card_dlc03_co_16.png",
         "card_inner_base_path": null,
@@ -69,7 +74,7 @@
                 "type": "启动",
                 "location": "投影",
                 "consumption": null,
-                "text": "${tR01}，${tPrp}：将你持有的1张情报卡牌设置到晋升区，抽1张卡牌"
+                "text": "${tR01}，${tPrp}：抽1张卡牌，你可以将你持有的1张情报卡牌设置到晋升区"
             }
         ]
     }

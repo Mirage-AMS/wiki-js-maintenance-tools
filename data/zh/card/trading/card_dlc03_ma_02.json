@@ -11,7 +11,12 @@
         "keep-rate": null
     },
     "faq": [],
-    "revise": [],
+    "revise": [
+        {
+            "date": "2026-12-15",
+            "content": "【血树】削弱，现在只在每轮第1次采集植物中生效。"
+        }
+    ],
     "card": {
         "card_id": null,
         "card_num": 1,
@@ -29,7 +34,7 @@
         "card_element_num_water": 1,
         "card_element_num_fire": 1,
         "card_element_num_air": 1,
-        "card_info_effect": "<n02> \n<b00>永久（素材） / 勿近\n<n02>只在你采集植物中，被采集植物的采集需求-2",
+        "card_info_effect": "<n02> \n<b00>永久（素材） / 勿近\n<n02>只在你每轮第1次采集植物中，被采集植物的采集需求-2",
         "card_info_description": null,
         "card_picture_path": "tmp/card_dlc03_ma_02.png",
         "card_inner_base_path": null,
@@ -62,7 +67,7 @@
                 "type": "永久",
                 "location": "素材",
                 "consumption": null,
-                "text": "只在你采集植物中，被采集植物的采集需求-2"
+                "text": "只在你每轮第1次采集植物中，被采集植物的采集需求-2"
             }
         ]
     }
