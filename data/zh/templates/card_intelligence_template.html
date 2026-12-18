@@ -797,6 +797,428 @@
     text-align: center;
     color: #666; /* 中性灰色，与整体风格协调 */
 }
+
+@media (max-width: 768px) {
+    .card-container {
+        width: 100%;
+        max-width: 100%;
+        margin: 12px auto;
+        box-sizing: border-box;
+        border: 1px solid #e5eaf1;
+        border-radius: 14px;
+        background: #f5f7fb;
+    }
+
+    .card-container .card-header {
+        padding: 20px 18px 18px;
+        background: linear-gradient(135deg, #1d314b, #355878);
+        border-bottom: 3px solid #d5a64a;
+    }
+
+    .card-container .card-header h2 {
+        padding-left: 12px;
+        border-left: 3px solid #e5bd69;
+        font-size: 22px !important;
+        line-height: 1.3;
+        overflow-wrap: anywhere;
+    }
+
+    .card-container .card-header > div {
+        padding-left: 15px;
+        margin-top: 8px;
+        color: #dce5ef;
+        overflow-wrap: anywhere;
+    }
+
+    .card-container .card-upper {
+        flex-direction: column;
+        gap: 16px;
+        padding: 16px;
+    }
+
+    .card-container .card-image-container {
+        flex: none;
+        width: 100%;
+        min-width: 0;
+        gap: 0;
+    }
+
+    .card-container .card-image {
+        border: 0;
+        border-radius: 12px;
+        box-shadow: 0 8px 18px rgba(27,45,68,.16);
+    }
+
+    .card-container .card-meta-tags {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+        position: relative;
+        z-index: 1;
+        margin: -38px 10px 0;
+    }
+
+    .card-container .meta-tag {
+        display: block;
+        min-width: 0;
+        padding: 9px 11px;
+        border: 1px solid #e3e9f1;
+        border-radius: 10px;
+        background: rgba(255,255,255,.97);
+        box-shadow: 0 3px 10px rgba(27,45,68,.12);
+        color: #263b55;
+    }
+
+    .card-container .meta-label {
+        display: block;
+        padding: 0;
+        background: 0 0;
+        color: #748399;
+        font-size: 10px;
+        line-height: 1.3;
+    }
+
+    .card-container .meta-value {
+        display: block;
+        margin-top: 3px;
+        color: #263b55;
+        font-size: 13px;
+        font-weight: 700;
+        line-height: 1.35;
+        overflow-wrap: anywhere;
+    }
+
+    .card-container .card-description {
+        flex: none;
+        width: 100%;
+        min-width: 0;
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .card-container .basic-info-box,
+    .card-container .effect-box,
+    .card-container .stats-box {
+        grid-column: 1/-1;
+        min-width: 0;
+        margin: 0;
+        padding: 14px;
+        border: 1px solid #e5eaf1;
+        border-radius: 12px;
+        background: #fff;
+        box-shadow: 0 3px 10px rgba(34,52,74,.05);
+    }
+
+    .card-container .basic-info-box h3,
+    .card-container .effect-box h3,
+    .card-container .stats-box h3 {
+        margin: 0 0 12px !important;
+        padding: 0 0 0 10px !important;
+        border: 0 !important;
+        border-left: 3px solid #6084aa !important;
+        color: #263b55 !important;
+        font-size: 15px !important;
+        line-height: 1.4;
+    }
+
+    .card-container .basic-info-content {
+        margin: 0;
+    }
+
+    .card-container .info-row,
+    .card-container .value-row {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .card-container .value-row {
+        grid-template-columns: minmax(0, 1fr);
+        margin-bottom: 8px;
+    }
+
+    .card-container .value-row .empty-slot {
+        display: none;
+    }
+
+    .card-container .info-row .info-item:last-child {
+        grid-column: 1/-1;
+    }
+
+    .card-container .info-item {
+        display: flex;
+        min-width: 0;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+        gap: 4px;
+        padding: 10px 12px;
+        border: 1px solid #e8edf3;
+        border-radius: 9px;
+        background: #f7f9fc;
+    }
+
+    .card-container .info-label {
+        color: #748399;
+        font-size: 11px;
+        font-weight: 500;
+    }
+
+    .card-container .info-item > span:last-child {
+        min-width: 0;
+        color: #263b55;
+        font-size: 14px;
+        font-weight: 600;
+        line-height: 1.45;
+        text-align: left;
+        overflow-wrap: anywhere;
+    }
+
+    .card-container .condition-box {
+        min-width: 0;
+        margin: 0;
+        padding: 12px;
+        border: 1px solid #eee5d3;
+        border-left: 3px solid #d5a64a;
+        border-radius: 10px;
+        background: #fffdf8;
+        box-shadow: 0 2px 8px rgba(74,58,25,.04);
+    }
+
+    .card-container .condition-box h3 {
+        display: block !important;
+        margin: 0 0 6px !important;
+        color: #94702b !important;
+        font-size: 12px !important;
+        line-height: 1.4;
+    }
+
+    .card-container .condition-content {
+        display: block;
+        max-width: 100%;
+        color: #48566a;
+        font-size: 13px;
+        line-height: 1.55;
+        overflow-wrap: anywhere;
+    }
+
+    .card-container .effect-box {
+        border-top: 3px solid #6084aa;
+    }
+
+    .card-container .effect-content,
+    .card-container .stats-content {
+        margin: 0;
+    }
+
+    .card-container .effect-item {
+        margin: 0;
+        padding: 10px 0 10px 10px;
+        border-bottom: 1px solid #edf1f5;
+        border-left-color: #9eb4ca;
+    }
+
+    .card-container .effect-item:last-child {
+        border-bottom: 0;
+    }
+
+    .card-container .effect-header {
+        gap: 6px;
+    }
+
+    .card-container .effect-type-tag {
+        padding: 4px 9px;
+        border-radius: 999px;
+        font-size: 12px;
+    }
+
+    .card-container .effect-note,
+    .card-container .effect-text,
+    .card-container .faq-answer,
+    .card-container .faq-question,
+    .card-container .revision-content {
+        overflow-wrap: anywhere;
+    }
+
+    .card-container .effect-text {
+        color: #3e4f63;
+        font-size: 14px;
+        line-height: 1.65;
+    }
+
+    .card-container .effect-note {
+        margin: 10px 0 0;
+        padding: 10px 12px;
+        border-radius: 8px;
+        background: #f7f9fc;
+    }
+
+    .card-container .stats-content {
+        padding: 0;
+        background: 0 0;
+    }
+
+    .card-container .stats-row {
+        display: grid;
+        width: 100%;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .card-container .stat-item {
+        min-width: 0;
+        padding: 10px 5px;
+        border: 1px solid #e8edf3;
+        border-radius: 9px;
+        background: #f7f9fc;
+    }
+
+    .card-container .stat-label {
+        color: #748399;
+        font-size: 11px;
+        line-height: 1.4;
+    }
+
+    .card-container .stat-value {
+        display: block;
+        margin-top: 4px;
+        color: #263b55;
+        font-size: 16px;
+        line-height: 1.3;
+    }
+
+    .card-container .card-related-section {
+        margin: 0 16px 16px;
+        border: 1px solid #e5eaf1;
+        border-radius: 12px;
+        box-shadow: 0 3px 10px rgba(34,52,74,.05);
+    }
+
+    .card-container .section-title {
+        margin: 0;
+        padding: 14px 14px 8px;
+    }
+
+    .card-container .section-title h3 {
+        margin: 0 !important;
+        color: #263b55 !important;
+        font-size: 15px !important;
+    }
+
+    .card-container .related-cards-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        padding: 8px 12px 12px;
+    }
+
+    .card-container .related-card-info,
+    .card-container .related-card-link {
+        min-width: 0;
+    }
+
+    .card-container .related-card-item {
+        height: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+        padding: 8px;
+        border: 1px solid #e8edf3;
+        border-radius: 10px;
+        background: #fff;
+    }
+
+    .card-container .related-card-thumbnail {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 32/17;
+        flex: none;
+    }
+
+    .card-container .related-card-thumbnail img {
+        display: block;
+        width: 100%;
+        height: 100%;
+    }
+
+    .card-container .related-card-name {
+        display: -webkit-box;
+        min-height: 2.7em;
+        white-space: normal;
+        line-height: 1.35;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 2;
+        overflow: hidden;
+        overflow-wrap: anywhere;
+    }
+
+    .card-container .related-card-brief {
+        font-size: 12px;
+        line-height: 1.45;
+        overflow-wrap: anywhere;
+    }
+
+    .card-container .card-footer {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+        padding: 0 16px 16px;
+    }
+
+    .card-container .card-faq,
+    .card-container .card-revise {
+        min-width: 0;
+        padding: 12px;
+        border: 1px solid #e5eaf1;
+        border-radius: 12px;
+        background: #fff;
+    }
+
+    .card-container .card-faq h3,
+    .card-container .card-revise h3 {
+        margin: 0 0 10px !important;
+        color: #263b55 !important;
+        font-size: 14px !important;
+        line-height: 1.4;
+    }
+
+    .card-container .faq-item,
+    .card-container .revision-item {
+        padding: 9px;
+        border-radius: 8px;
+    }
+
+    .card-container .faq-question {
+        padding-right: 22px;
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    .card-container .faq-toggle-icon {
+        width: 18px;
+        height: 18px;
+    }
+
+    .card-container .faq-answer {
+        font-size: 13px;
+        line-height: 1.55;
+    }
+
+    .card-container .no-faq,
+    .card-container .no-revision {
+        padding: 10px 6px;
+        font-size: 12px;
+        overflow-wrap: anywhere;
+    }
+
+}
+
+@media (max-width: 380px) {
+    .card-container .card-footer,
+    .card-container .related-cards-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}
 </style>
 
 <!-- FAQ折叠展开功能脚本 -->
